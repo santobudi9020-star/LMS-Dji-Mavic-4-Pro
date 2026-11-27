@@ -1,0 +1,7 @@
+node_modules/
+.vercel
+.DS_Store
+*.log
+_blok_*.js
+_app_lama.js
+_markup.html
