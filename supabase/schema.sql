@@ -130,6 +130,15 @@ drop trigger if exists nilai_sentuh on public.nilai;
 create trigger nilai_sentuh after insert or update on public.nilai
   for each row execute function public.sentuh_peserta();
 
+-- Kedua fungsi di atas tidak boleh dipanggil lewat /rest/v1/rpc.
+-- Postgres tidak memeriksa hak EXECUTE untuk fungsi pemicu, sehingga
+-- sentuh_peserta aman dicabut dari semua peran API. punya_peran tetap
+-- dipertahankan bagi peran authenticated karena dipakai di dalam
+-- kebijakan RLS yang dievaluasi sebagai peran itu.
+revoke all on function public.sentuh_peserta() from public, anon, authenticated;
+revoke all on function public.punya_peran(text) from public, anon;
+grant execute on function public.punya_peran(text) to authenticated;
+
 -- ---------------------------------------------------------------------
 -- 3. Row Level Security
 --
@@ -252,7 +261,8 @@ create policy pengaturan_ubah on public.pengaturan
 -- 4. Tampilan ringkas untuk dasbor
 -- ---------------------------------------------------------------------
 
-create or replace view public.rekap_peserta as
+create or replace view public.rekap_peserta
+with (security_invoker = true) as
 select
   p.id, p.nama, p.kode, p.aktif,
   count(n.bab)                                   as modul_dinilai,
@@ -263,7 +273,8 @@ from public.peserta p
 left join public.nilai n on n.pid = p.id
 group by p.id, p.nama, p.kode, p.aktif;
 
-create or replace view public.rekap_bab as
+create or replace view public.rekap_bab
+with (security_invoker = true) as
 select
   n.bab,
   count(*)                               as dikerjakan,
