@@ -50,7 +50,12 @@ const Store = {
     this.siap = true;
   },
   _h(extra){
-    const h = {'apikey':this.key,'Authorization':'Bearer '+(this.token||this.key),'Content-Type':'application/json'};
+    /* Kunci anon lama berbentuk JWT dan dipakai sekaligus sebagai Bearer.
+       Kunci publishable baru (sb_publishable_...) bukan JWT, jadi Bearer
+       hanya dikirim bila ada token pengguna yang sedang masuk. */
+    const h = {'apikey':this.key,'Content-Type':'application/json'};
+    if(this.token) h['Authorization'] = 'Bearer '+this.token;
+    else if(/^ey/.test(this.key)) h['Authorization'] = 'Bearer '+this.key;
     return Object.assign(h, extra||{});
   },
 
