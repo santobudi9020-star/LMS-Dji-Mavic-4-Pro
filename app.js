@@ -6,7 +6,7 @@
 const M = window.MODUL || [];
 const BAGIAN = {A:'Pengenalan & keselamatan',B:'Persiapan & pengoperasian',C:'Operasional & pemanfaatan',
                 D:'Risiko & troubleshooting',E:'Aplikasi & sistem',F:'Legalitas, latihan & evaluasi'};
-const FILM = '/video/';
+const FILM = 'https://claude.ai/artifact/7nsBCgE8SJE5AQJaNvd5qi'; // ganti dengan alamat Vercel film setelah terbit
 const AMBANG = 80;           /* ambang lulus usulan modul, persen */
 const MAKS = 6;              /* 3 pilihan ganda + 1 isian + 2 untuk skenario */
 
