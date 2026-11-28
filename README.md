@@ -17,7 +17,7 @@ Tiga peran: **peserta** (nama + kode satuan, tanpa akun), **instruktur**, dan **
 | `app.js` | Logika aplikasi, penilaian, dan lapisan data |
 | `modul.js` | Materi dan soal 19 modul |
 | `logo.png`, `favicon.png` | Logo Gugus Keamanan Laut untuk header dan halaman masuk |
-| `video/` | Film ringkasan 4 menit 44 detik, situs terpisah. Deploy sebagai project Vercel kedua dengan **Root Directory** `video`. Setelah terbit, isi alamatnya pada konstanta `FILM` di `app.js` |
+| `video/` | Film ringkasan 4 menit 44 detik, situs terpisah. Deploy sebagai project Vercel kedua dengan **Root Directory** `video`. Alamat terbitnya https://film-drone-mavic4.vercel.app, terpasang pada konstanta `FILM` di `app.js` |
 | `config.js` | URL dan kunci anon Supabase. **Wajib diisi** |
 | `supabase/schema.sql` | Tabel, kebijakan RLS, tampilan rekap, data awal |
 | `vercel.json` | Pengaturan header dan cache |
