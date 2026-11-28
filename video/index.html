@@ -1,0 +1,1132 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" type="image/png" href="../favicon.png">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>Ringkasan Mavic 4 Pro</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Architects+Daughter&display=swap">
+<style>
+  :root{
+    --page:#12141a; --panel:#1b1e26; --line:#2b3040; --fg:#e8eaf0; --dim:#9aa3b5;
+    --blue:#2f6fd0; --red:#c0392b; --green:#2e8b57; --yellow:#c8860d;
+  }
+  @media (prefers-color-scheme: light){ :root:not([data-theme="dark"]){
+    --page:#eceae4; --panel:#ffffff; --line:#d8d4cb; --fg:#1d2026; --dim:#636a78;
+  }}
+  :root[data-theme="light"]{ --page:#eceae4; --panel:#ffffff; --line:#d8d4cb; --fg:#1d2026; --dim:#636a78; }
+  :root[data-theme="dark"]{ --page:#12141a; --panel:#1b1e26; --line:#2b3040; --fg:#e8eaf0; --dim:#9aa3b5; color-scheme:dark }
+  *{box-sizing:border-box}
+  body{background:var(--page);color:var(--fg);font-family:Inter,system-ui,sans-serif;margin:0}
+  #app{padding-block:22px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));max-width:1180px;margin:0 auto}
+  h1{font-family:'Space Grotesk',Inter,sans-serif;font-size:1.32rem;margin:0 0 4px;letter-spacing:-.01em;text-wrap:balance}
+  .sub{color:var(--dim);font-size:.86rem;margin:0 0 18px}
+  .headRow{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+  .headRow img{width:52px;height:52px;border-radius:50%;flex:none}
+  .headRow h1{margin:0 0 2px}.headRow .sub{margin:0}
+  .unit{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);font-weight:600;margin-bottom:2px}
+  #hudLogo{position:absolute;top:1.6%;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:.6em;background:rgba(10,16,30,.62);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:.28em .9em .28em .3em;color:#fff;font-weight:600;letter-spacing:.1em;font-size:clamp(8px,.9vw,12px);white-space:nowrap}
+  #hudLogo img{width:2.9em;height:2.9em;border-radius:50%}
+  @media(max-width:560px){#hudLogo span{display:none}#hudLogo{padding:.25em}}
+  #frame{position:relative;width:100%;aspect-ratio:16/9;max-width:100%;background:#000;border-radius:12px;overflow:hidden;box-shadow:0 10px 36px rgba(0,0,0,.34)}
+  #stage{position:absolute;inset:0}
+  #stage svg{position:absolute;inset:0;width:100%;height:100%;visibility:hidden}
+  #stage svg.on{visibility:visible}
+  svg text{font-family:Inter,system-ui,sans-serif}
+  .mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+  .hand{font-family:'Architects Daughter',cursive}
+  .disp{font-family:'Space Grotesk',Inter,sans-serif}
+  #hud{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:flex-start;padding:2.1% 2.4%;pointer-events:none;font-size:clamp(9px,1.05vw,14px)}
+  .plate{background:rgba(10,12,16,.62);color:#f2f4f8;border-radius:6px;padding:.42em .7em;letter-spacing:.06em;text-transform:uppercase;line-height:1.35;backdrop-filter:blur(3px)}
+  .plate b{font-weight:600}
+  #sub{position:absolute;left:6%;right:6%;bottom:5.4%;text-align:center;pointer-events:none}
+  #sub span{display:inline-block;background:rgba(10,12,16,.76);color:#fff;border-radius:7px;padding:.34em .72em;font-size:clamp(11px,1.65vw,23px);line-height:1.4;max-width:100%;border-left:3px solid var(--blue)}
+  #prog{position:absolute;left:0;bottom:0;height:3px;background:var(--blue);width:0}
+  #bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+  button{font:inherit;font-size:.84rem;background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:.5em .9em;cursor:pointer}
+  button:hover{border-color:var(--blue)}
+  button.p{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:600}
+  #scrub{flex:1 1 200px;min-width:160px;accent-color:var(--blue)}
+  #clock{font-family:'JetBrains Mono',monospace;font-size:.84rem;color:var(--dim);min-width:8.5em}
+  .legend{margin-top:26px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(215px,1fr))}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:13px 15px}
+  .card h3{font-family:'Space Grotesk',Inter,sans-serif;font-size:.84rem;margin:0 0 5px;letter-spacing:.02em}
+  .card p{margin:0;font-size:.79rem;color:var(--dim);line-height:1.5}
+  .swatch{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;vertical-align:1px}
+  .note{margin-top:20px;font-size:.79rem;color:var(--dim);line-height:1.6;max-width:68ch}
+  body.rec #app{padding:0;max-width:none}
+  body.rec .headRow,body.rec h1,body.rec .sub,body.rec #bar,body.rec .legend,body.rec .note{display:none}
+  body.rec #frame{border-radius:0;height:100vh;aspect-ratio:auto;max-width:none}
+</style>
+
+<div id="app">
+  <div class="headRow">
+    <img src="../logo.png" alt="Logo Gugus Keamanan Laut">
+    <div><div class="unit">Guskamla Koarmada I</div>
+    <h1>Ringkasan Modul Drone DJI Mavic 4 Pro</h1>
+    <p class="sub">Satu video 4 menit 45 detik · 19 bab · 19 adegan · empat gaya animasi</p></div>
+  </div>
+
+  <div id="frame">
+    <div id="stage"></div>
+    <div id="hud">
+      <div class="plate" id="hudL">BAGIAN A · PENGENALAN</div>
+      <div id="hudLogo"><img src="../logo.png" alt=""><span>GUSKAMLA KOARMADA I</span></div>
+      <div class="plate" id="hudR">BAB 1 · 00:00</div>
+    </div>
+    <div id="sub"></div>
+    <div id="prog"></div>
+    <audio id="vo" src="narasi.mp3" preload="auto"></audio>
+  </div>
+
+  <div id="bar">
+    <button class="p" id="play">Putar</button>
+    <button id="restart">Ulang</button>
+    <input type="range" id="scrub" min="0" max="240" step="0.1" value="0" aria-label="Posisi waktu">
+    <span id="clock">00:00 / 04:45</span>
+    <button id="tsub">Subtitle: aktif</button>
+    <button id="tvol">Suara: aktif</button>
+    <button id="trec">Mode rekam</button>
+    <button id="tfs">Layar penuh</button>
+  </div>
+
+  <div class="legend">
+    <div class="card"><h3><span class="swatch" style="background:#4f8ef0"></span>Technical Line Diagram</h3><p>Bab 2, 3, 4, 5, 8, 13, 15. Latar grafit, garis tipis, label mono, penunjuk bernomor.</p></div>
+    <div class="card"><h3><span class="swatch" style="background:#b9975b"></span>Isometric 2.5D</h3><p>Bab 6, 9, 10, 11, 17. Bidang kertas hangat, bentuk isometrik datar, figur tanpa wajah.</p></div>
+    <div class="card"><h3><span class="swatch" style="background:#2a5cb3"></span>Whiteboard Explainer</h3><p>Bab 1, 7, 12, 16, 18, 19. Papan putih, goresan spidol bertahap, tiga warna spidol.</p></div>
+    <div class="card"><h3><span class="swatch" style="background:#2e8b57"></span>Tabletop App Flythrough</h3><p>Bab 14. Alas bertitik, kartu antarmuka DJI Fly, kamera meluncur antarkartu.</p></div>
+  </div>
+
+  <p class="note">Narasi Anda sudah tertanam di halaman ini: tekan Putar dan film berjalan bersama suaranya. Tekan <b>Mode rekam</b> untuk menyembunyikan seluruh antarmuka, lalu rekam layar dari detik 0 sampai habis pada 1920 × 1080, 30 fps. Setiap adegan berpindah tepat pada jeda antarkalimat dalam rekaman. Saat merekam layar, aktifkan penangkapan suara sistem agar narasi ikut terekam; bila perekam Anda tidak bisa, matikan tombol Suara lalu gabungkan berkas MP3 aslinya di penyunting video — keduanya sejajar pada detik nol.</p>
+</div>
+
+<script>
+/* ============================= PALET & KONSTANTA ============================ */
+const NS='http://www.w3.org/2000/svg';
+const C={blue:'#2f6fd0',red:'#c0392b',green:'#2e8b57',yellow:'#c8860d'};
+/* technical skin */  const TK={bg:'#14171d',grid:'#20252f',line:'#cfd6e4',dim:'#79839a',acc:'#4f8ef0'};
+/* isometric skin */  const IS={bg:'#f1ebe0',ink:'#39342d',dim:'#8b8275',top:'#cdd8e6',left:'#9db0c8',right:'#7c8ca6',gnd:'#d7e0c6',gnd2:'#c3cfb0'};
+/* whiteboard skin */ const WB={bg:'#f8f7f3',ink:'#23262c',ghost:'#dcdad3',blue:'#2a5cb3',red:'#c0392b',green:'#2e8b57'};
+/* tabletop skin */   const TB={mat:'#e7e3da',dot:'#cdc7bb',card:'#ffffff',ink:'#2b2f36',dim:'#79818e'};
+const W=1920,H=1080;
+
+/* ================================= HELPERS ================================= */
+function mk(t,a){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e}
+function add(p,t,a){const e=mk(t,a);p.appendChild(e);return e}
+function G(p,tr){return add(p,'g',tr?{transform:tr}:{})}
+function T(p,x,y,s,o){o=o||{};const e=add(p,'text',{x:x,y:y,'font-size':o.size||30,fill:o.fill||'#000','text-anchor':o.anchor||'start','font-weight':o.weight||400,'letter-spacing':o.ls||0});if(o.cls)e.setAttribute('class',o.cls);e.textContent=s;return e}
+function ez(p){return p<0?0:p>1?1:(p<.5?2*p*p:1-2*(1-p)*(1-p))}
+function lerp(a,b,p){return a+(b-a)*p}
+
+/* hand-drawn geometry ----------------------------------------------------- */
+function wob(pts,amp){let d='';for(let i=0;i<pts.length;i++){const x=pts[i][0]+Math.sin(i*1.73+pts[i][0]*.013)*amp,y=pts[i][1]+Math.cos(i*2.11+pts[i][1]*.017)*amp;d+=(i?' L ':'M ')+x.toFixed(1)+' '+y.toFixed(1)}return d}
+function seg(x1,y1,x2,y2,step){const n=Math.max(2,Math.round(Math.hypot(x2-x1,y2-y1)/(step||46))),p=[];for(let i=0;i<=n;i++)p.push([lerp(x1,x2,i/n),lerp(y1,y2,i/n)]);return p}
+function hL(p,x1,y1,x2,y2,o){o=o||{};return add(p,'path',{d:wob(seg(x1,y1,x2,y2),o.amp==null?2.1:o.amp),fill:'none',stroke:o.s||WB.ink,'stroke-width':o.w||5,'stroke-linecap':'round'})}
+function hR(p,x,y,w,h,o){o=o||{};const pts=[].concat(seg(x,y,x+w,y),seg(x+w,y,x+w,y+h),seg(x+w,y+h,x,y+h),seg(x,y+h,x-3,y-2));return add(p,'path',{d:wob(pts,o.amp==null?1.9:o.amp),fill:o.fill||'none',stroke:o.s||WB.ink,'stroke-width':o.w||5,'stroke-linecap':'round'})}
+function hC(p,cx,cy,r,o){o=o||{};const pts=[],n=30,ry=o.ry||r;for(let i=0;i<=n;i++){const a=-1.25+(i/n)*(Math.PI*2+.38);pts.push([cx+Math.cos(a)*r,cy+Math.sin(a)*ry])}return add(p,'path',{d:wob(pts,1.5),fill:o.fill||'none',stroke:o.s||WB.ink,'stroke-width':o.w||5,'stroke-linecap':'round'})}
+function hArrow(p,x1,y1,x2,y2,o){o=o||{};const g=G(p);hL(g,x1,y1,x2,y2,o);const a=Math.atan2(y2-y1,x2-x1),L=o.head||20;hL(g,x2,y2,x2-Math.cos(a-.42)*L,y2-Math.sin(a-.42)*L,o);hL(g,x2,y2,x2-Math.cos(a+.42)*L,y2-Math.sin(a+.42)*L,o);return g}
+function hCheck(p,x,y,s,o){o=o||{};const g=G(p);hL(g,x,y+s*.5,x+s*.42,y+s*.95,{s:o.s||WB.green,w:o.w||6});hL(g,x+s*.42,y+s*.95,x+s*1.05,y-s*.18,{s:o.s||WB.green,w:o.w||6});return g}
+function hCross(p,x,y,s,o){o=o||{};const g=G(p);hL(g,x,y,x+s,y+s,{s:o.s||WB.red,w:o.w||6});hL(g,x+s,y,x,y+s,{s:o.s||WB.red,w:o.w||6});return g}
+
+/* ============================== PUSTAKA GLIF =============================== */
+/* A-01 drone, tampak atas. Ruang lokal -100..100, sumbu y ke bawah. */
+function droneTop(p,cx,cy,sc,o){
+  o=o||{};const st=o.s||TK.line, w=o.w||3.2, acc=o.acc||TK.acc;
+  const g=G(p,'translate('+cx+','+cy+') scale('+sc+')');
+  const arm=[[-74,-56],[74,-56],[78,52],[-78,52]];
+  arm.forEach(function(a){add(g,'line',{x1:a[0]*.42,y1:a[1]*.42,x2:a[0],y2:a[1],stroke:st,'stroke-width':w,'stroke-linecap':'round'})});
+  arm.forEach(function(a){add(g,'ellipse',{cx:a[0],cy:a[1],rx:40,ry:11,fill:'none',stroke:st,'stroke-width':w*.8,opacity:.85})});
+  add(g,'rect',{x:-32,y:-26,width:64,height:56,rx:13,fill:'none',stroke:st,'stroke-width':w});
+  add(g,'rect',{x:-14,y:-38,width:28,height:13,rx:5,fill:'none',stroke:acc,'stroke-width':w});      /* LiDAR depan */
+  add(g,'circle',{cx:0,cy:36,r:15,fill:'none',stroke:acc,'stroke-width':w});                        /* gimbal */
+  add(g,'circle',{cx:0,cy:36,r:6,fill:acc,opacity:.5});
+  add(g,'rect',{x:-9,y:-8,width:18,height:22,rx:3,fill:'none',stroke:st,'stroke-width':w*.7,opacity:.8}); /* baterai */
+  return g;
+}
+/* A-02 remote */
+function remote(p,cx,cy,sc,o){
+  o=o||{};const st=o.s||TK.line,w=o.w||3.2,acc=o.acc||TK.acc;
+  const g=G(p,'translate('+cx+','+cy+') scale('+sc+')');
+  add(g,'rect',{x:-96,y:-54,width:192,height:112,rx:17,fill:'none',stroke:st,'stroke-width':w});
+  add(g,'rect',{x:-62,y:-34,width:124,height:66,rx:7,fill:'none',stroke:st,'stroke-width':w*.75,opacity:.75});
+  add(g,'circle',{cx:-74,cy:36,r:15,fill:'none',stroke:acc,'stroke-width':w});
+  add(g,'circle',{cx:74,cy:36,r:15,fill:'none',stroke:acc,'stroke-width':w});
+  add(g,'line',{x1:-58,y1:-54,x2:-74,y2:-104,stroke:st,'stroke-width':w,'stroke-linecap':'round'});
+  add(g,'line',{x1:58,y1:-54,x2:74,y2:-104,stroke:st,'stroke-width':w,'stroke-linecap':'round'});
+  return g;
+}
+/* A-03 baterai */
+function batt(p,x,y,sc,lvl,o){
+  o=o||{};const st=o.s||TK.line,g=G(p,'translate('+x+','+y+') scale('+sc+')');
+  add(g,'rect',{x:-40,y:-26,width:80,height:52,rx:7,fill:'none',stroke:st,'stroke-width':3.2});
+  add(g,'rect',{x:40,y:-9,width:9,height:18,rx:3,fill:st});
+  const fill=lvl>.6?C.green:lvl>.3?C.yellow:C.red;
+  add(g,'rect',{x:-33,y:-18,width:66*Math.max(.06,lvl),height:36,rx:4,fill:fill,opacity:.85});
+  return g;
+}
+/* A-04 baling-baling */
+function prop(p,x,y,sc,o){o=o||{};const st=o.s||TK.line,g=G(p,'translate('+x+','+y+') scale('+sc+')');
+  add(g,'ellipse',{cx:0,cy:0,rx:46,ry:10,fill:'none',stroke:st,'stroke-width':3});
+  add(g,'circle',{cx:0,cy:0,r:7,fill:st});return g}
+/* A-05 mata (VLOS) */
+function eye(p,x,y,sc,o){o=o||{};const st=o.s||WB.ink,g=G(p,'translate('+x+','+y+') scale('+sc+')');
+  add(g,'path',{d:'M -46 0 Q 0 -32 46 0 Q 0 32 -46 0 Z',fill:'none',stroke:st,'stroke-width':o.w||5,'stroke-linecap':'round'});
+  add(g,'circle',{cx:0,cy:0,r:12,fill:st});return g}
+/* A-07 figur isometrik tanpa wajah */
+function figure(p,x,y,sc,col){
+  const g=G(p,'translate('+x+','+y+') scale('+sc+')');
+  add(g,'circle',{cx:0,cy:-54,r:13,fill:col||IS.ink});
+  add(g,'path',{d:'M -14 -36 L 14 -36 L 11 6 L -11 6 Z',fill:col||IS.ink});
+  add(g,'rect',{x:-11,y:6,width:8,height:26,rx:3,fill:col||IS.ink});
+  add(g,'rect',{x:3,y:6,width:8,height:26,rx:3,fill:col||IS.ink});
+  return g;
+}
+/* A-06 garis tanah dengan rintangan */
+function groundLine(p,y,o){
+  o=o||{};const st=o.s||WB.ink,g=G(p);
+  hL(g,120,y,1800,y,{s:st,w:o.w||5});
+  function tree(x,h){hL(g,x,y,x,y-h,{s:st,w:4});hC(g,x,y-h-22,24,{s:st,w:4})}
+  function bld(x,h,w){hR(g,x,y-h,w,h,{s:st,w:4})}
+  function pole(x,h){hL(g,x,y,x,y-h,{s:st,w:4});hL(g,x-22,y-h,x+22,y-h,{s:st,w:4})}
+  tree(300,74);bld(520,104,120);pole(760,132);tree(1500,62);bld(1640,86,108);
+  return g;
+}
+/* proyeksi isometrik */
+function iso(x,y,z){return [(x-y)*.866,(x+y)*.5-z]}
+function tile(p,ox,oy,x,y,s,fill,o){
+  o=o||{};const a=iso(x*s,y*s,0),b=iso((x+1)*s,y*s,0),c=iso((x+1)*s,(y+1)*s,0),d=iso(x*s,(y+1)*s,0);
+  return add(p,'polygon',{points:[[ox+a[0],oy+a[1]],[ox+b[0],oy+b[1]],[ox+c[0],oy+c[1]],[ox+d[0],oy+d[1]]].map(function(q){return q[0].toFixed(1)+','+q[1].toFixed(1)}).join(' '),fill:fill,stroke:o.s||'none','stroke-width':o.w||0,opacity:o.op==null?1:o.op});
+}
+function isoBox(p,ox,oy,x,y,z,s,h){
+  const g=G(p);
+  function P(pts){return pts.map(function(q){const r=iso(q[0],q[1],q[2]);return (ox+r[0]).toFixed(1)+','+(oy+r[1]).toFixed(1)}).join(' ')}
+  const x0=x*s,y0=y*s,x1=(x+1)*s,y1=(y+1)*s;
+  add(g,'polygon',{points:P([[x0,y0,z+h],[x1,y0,z+h],[x1,y1,z+h],[x0,y1,z+h]]),fill:IS.top});
+  add(g,'polygon',{points:P([[x0,y1,z+h],[x1,y1,z+h],[x1,y1,z],[x0,y1,z]]),fill:IS.right});
+  add(g,'polygon',{points:P([[x0,y0,z+h],[x0,y1,z+h],[x0,y1,z],[x0,y0,z]]),fill:IS.left});
+  return g;
+}
+
+/* ============================== LATAR / SKIN =============================== */
+function bgTech(s){
+  add(s,'rect',{x:0,y:0,width:W,height:H,fill:TK.bg});
+  const g=G(s);
+  for(let x=0;x<=W;x+=80)add(g,'line',{x1:x,y1:0,x2:x,y2:H,stroke:TK.grid,'stroke-width':1});
+  for(let y=0;y<=H;y+=80)add(g,'line',{x1:0,y1:y,x2:W,y2:y,stroke:TK.grid,'stroke-width':1});
+  add(s,'rect',{x:0,y:0,width:W,height:H,fill:'url(#vign)'});
+  return s;
+}
+function bgIso(s){
+  add(s,'rect',{x:0,y:0,width:W,height:H,fill:IS.bg});
+  const g=G(s);g.setAttribute('opacity','.5');
+  for(let i=-6;i<34;i++){const a=iso(i*120,-900,0),b=iso(i*120,2400,0);add(g,'line',{x1:960+a[0],y1:560+a[1],x2:960+b[0],y2:560+b[1],stroke:'#ded5c5','stroke-width':1.4})}
+  for(let j=-6;j<34;j++){const a=iso(-900,j*120,0),b=iso(2400,j*120,0);add(g,'line',{x1:960+a[0],y1:560+a[1],x2:960+b[0],y2:560+b[1],stroke:'#ded5c5','stroke-width':1.4})}
+  return s;
+}
+function bgBoard(s){
+  add(s,'rect',{x:0,y:0,width:W,height:H,fill:WB.bg});
+  const g=G(s);g.setAttribute('opacity','.5');
+  /* bekas hapusan samar */
+  hC(g,330,760,88,{s:WB.ghost,w:5});hL(g,1440,230,1700,205,{s:WB.ghost,w:5});
+  hR(g,1520,790,220,110,{s:WB.ghost,w:5});hL(g,220,300,420,286,{s:WB.ghost,w:5});
+  hC(g,1180,920,54,{s:WB.ghost,w:5});hArrow(g,640,210,860,250,{s:WB.ghost,w:5});
+  add(s,'rect',{x:0,y:0,width:W,height:H,fill:'url(#sheen)',opacity:'.5'});
+  return s;
+}
+function bgMat(s){
+  add(s,'rect',{x:0,y:0,width:W,height:H,fill:TB.mat});
+  const g=G(s);
+  for(let y=40;y<H;y+=52)for(let x=40;x<W;x+=52)add(g,'circle',{cx:x,cy:y,r:2.2,fill:TB.dot});
+  return s;
+}
+/* spidol melayang */
+function marker(p,col){
+  const g=G(p);
+  const sh=add(g,'ellipse',{cx:0,cy:96,rx:30,ry:9,fill:'#000',opacity:.14});
+  const b=G(g);
+  add(b,'rect',{x:-13,y:-96,width:26,height:112,rx:7,fill:'#fbfbf9',stroke:'#cfccc4','stroke-width':2});
+  add(b,'rect',{x:-13,y:-96,width:26,height:22,rx:7,fill:col});
+  add(b,'path',{d:'M -9 16 L 9 16 L 5 40 L -5 40 Z',fill:'#5c5a55'});
+  g.__sh=sh;return g;
+}
+
+/* ============================= KUMPULAN ANIMASI ============================ */
+function Anim(){
+  const L=[];
+  const api={
+    list:L,
+    raw:function(el,s,e,f){L.push({el:el,s:s,e:e,f:f});return el},
+    fade:function(el,s,e){return api.raw(el,s,e,function(el,p){el.style.opacity=ez(p)})},
+    rise:function(el,s,e,dy){dy=dy==null?28:dy;return api.raw(el,s,e,function(el,p){const q=ez(p);el.style.opacity=q;el.setAttribute('transform','translate(0,'+((1-q)*dy).toFixed(2)+')')})},
+    pop:function(el,s,e,cx,cy){return api.raw(el,s,e,function(el,p){const q=ez(p),k=.86+.14*q;el.style.opacity=q;el.setAttribute('transform','translate('+cx+','+cy+') scale('+k.toFixed(3)+') translate('+(-cx)+','+(-cy)+')')})},
+    draw:function(el,s,e){
+      const list=el.tagName==='g'?[].slice.call(el.querySelectorAll('path,line,polyline,circle,ellipse,rect,polygon')):[el];
+      list.forEach(function(n){let L0=0;try{L0=n.getTotalLength?n.getTotalLength():0}catch(x){}
+        if(!L0){const bb=n.getBBox?n.getBBox():{width:0,height:0};L0=(bb.width+bb.height)*2||200}
+        n.style.strokeDasharray=L0;n.style.strokeDashoffset=L0;n.__L=L0});
+      /* goresan berurutan: tiap elemen punya jendela sendiri, saling tumpang 40% */
+      const N=list.length,step=1/(N-.6*(N-1)||1);
+      return api.raw(el,s,e,function(el,p){const q=p<0?0:p>1?1:p;
+        list.forEach(function(n,i){
+          const k=Math.max(0,Math.min(1,(q-i*step*.4)/step));
+          n.style.strokeDashoffset=n.__L*(1-k);n.style.opacity=1})})},
+    /* tulis tangan: singkap kiri ke kanan dengan clip */
+    write:function(el,s,e,box){
+      const svg=el.ownerSVGElement;let b=box;
+      if(!b){try{b=el.getBBox()}catch(x){b={x:0,y:0,width:600,height:60}}}
+      const id='cw'+(Anim.n=(Anim.n||0)+1);
+      const cp=add(svg.querySelector('defs'),'clipPath',{id:id});
+      const r=add(cp,'rect',{x:b.x-8,y:b.y-16,width:0,height:b.height+32});
+      el.setAttribute('clip-path','url(#'+id+')');
+      return api.raw(el,s,e,function(el,p){const q=p<0?0:p>1?1:p;r.setAttribute('width',(b.width+22)*q)})},
+    move:function(el,s,e,x0,y0,x1,y1){return api.raw(el,s,e,function(el,p){const q=ez(p);el.setAttribute('transform','translate('+lerp(x0,x1,q).toFixed(1)+','+lerp(y0,y1,q).toFixed(1)+')')})},
+    count:function(el,s,e,a,b,suf){return api.raw(el,s,e,function(el,p){const q=ez(p);el.textContent=Math.round(lerp(a,b,q)).toLocaleString('id-ID')+(suf||'')})},
+    /* kamera: kunci [{t,x,y,k}] */
+    cam:function(el,keys){return api.raw(el,keys[0].t,keys[keys.length-1].t,function(el,p){
+      const t=lerp(keys[0].t,keys[keys.length-1].t,p<0?0:p>1?1:p);
+      let i=0;while(i<keys.length-2&&t>keys[i+1].t)i++;
+      const a=keys[i],b=keys[i+1],q=ez((t-a.t)/(b.t-a.t||1));
+      const x=lerp(a.x,b.x,q),y=lerp(a.y,b.y,q),k=1/lerp(1/a.k,1/b.k,q);
+      el.setAttribute('transform','translate('+(960-x*k).toFixed(1)+','+(540-y*k).toFixed(1)+') scale('+k.toFixed(4)+')')})},
+    /* spidol mengikuti kunci posisi */
+    pen:function(el,keys){return api.raw(el,keys[0].t,keys[keys.length-1].t,function(el,p){
+      const t=lerp(keys[0].t,keys[keys.length-1].t,p<0?0:p>1?1:p);
+      let i=0;while(i<keys.length-2&&t>keys[i+1].t)i++;
+      const a=keys[i],b=keys[i+1],q=ez((t-a.t)/(b.t-a.t||1));
+      const lift=Math.sin(Math.min(1,Math.max(0,q))*Math.PI)*34;
+      el.setAttribute('transform','translate('+lerp(a.x,b.x,q).toFixed(1)+','+(lerp(a.y,b.y,q)-lift).toFixed(1)+')');
+      if(el.__sh){el.__sh.setAttribute('ry',(9+lift*.16).toFixed(1));el.__sh.setAttribute('opacity',(.14-lift*.0016).toFixed(3));el.__sh.setAttribute('cy',(96+lift).toFixed(1))}})}
+  };
+  return api;
+}
+
+/* ============================= PELAT & JUDUL ============================== */
+function techHead(s,t,sub){
+  T(s,120,132,t,{size:54,fill:TK.line,weight:600,cls:'disp'});
+  if(sub)T(s,120,176,sub,{size:26,fill:TK.dim,cls:'mono',ls:2});
+}
+function isoHead(s,t,sub){
+  T(s,120,132,t,{size:54,fill:IS.ink,weight:600,cls:'disp'});
+  if(sub)T(s,120,176,sub,{size:26,fill:IS.dim,cls:'mono',ls:2});
+}
+function numTag(p,x,y,n,col){
+  const g=G(p);add(g,'circle',{cx:x,cy:y,r:19,fill:'none',stroke:col||TK.acc,'stroke-width':2.6});
+  T(g,x,y+9,String(n),{size:22,fill:col||TK.acc,anchor:'middle',cls:'mono',weight:600});return g}
+function leader(p,x1,y1,x2,y2,col){
+  const g=G(p);add(g,'circle',{cx:x1,cy:y1,r:5,fill:col||TK.acc});
+  add(g,'path',{d:'M '+x1+' '+y1+' L '+x2+' '+y2,fill:'none',stroke:col||TK.acc,'stroke-width':2,opacity:.9});return g}
+
+/* ================================= ADEGAN ================================= */
+/*CUES_START*/
+const SCENES=[
+ {bab:'1',part:'A',style:'Whiteboard',dur:11,n:[
+   'Drone DJI Mavic 4 Pro.',
+   'Empat menit untuk merangkum sembilan belas bab modul.',
+   'Satu aturan mendahului semuanya:',
+   'jangan terbang sebelum ada izin satuan',
+   'dan lokasi dinyatakan boleh.']},
+ {bab:'1',part:'A',style:'Whiteboard',dur:15,n:[
+   'Mavic 4 Pro adalah drone sipil.',
+   'Manual pabrikan melarang penggunaan untuk operasi militer',
+   'atau penyelidikan tanpa izin.',
+   'Di ruang udara tidak dikendalikan, batas tinggi',
+   'seratus dua puluh meter tanpa persetujuan;',
+   'di KKOP perlu persetujuan;',
+   'drone selalu dalam pandangan mata.']},
+ {bab:'2',part:'A',style:'Technical',dur:12,n:[
+   'Kenali pesawatnya: LiDAR depan,',
+   'sensor pandang segala arah, gimbal tiga kamera,',
+   'baterai pintar, kartu memori.',
+   'Berat sekitar seribu enam puluh tiga gram,',
+   'terbang maksimum lima puluh satu menit pada kondisi uji.']},
+ {bab:'3 · 4',part:'A',style:'Technical',dur:12,n:[
+   'Pada remote, delapan kendali wajib hafal;',
+   'yang terpenting tombol Pause, rem dan pulang.',
+   'Mode Normal dan Cine untuk latihan.',
+   'Mode Sport mematikan penghindar rintangan',
+   'dan menuntut jarak rem tiga puluh meter.']},
+ {bab:'5',part:'B',style:'Technical',dur:14,n:[
+   'Persiapan. Lepas pelindung,',
+   'pasang baterai sampai berbunyi klik,',
+   'periksa baling-baling, isi penuh daya,',
+   'bersihkan lensa dan sensor.',
+   'Di aplikasi, atur tindakan hindar rintangan,',
+   'batas tinggi, batas jarak, dan tinggi pulang.']},
+ {bab:'6',part:'B',style:'Isometric',dur:16,n:[
+   'Letakkan drone di permukaan datar',
+   'dengan bagian belakang menghadap pilot.',
+   'Nyalakan motor, naik perlahan,',
+   'tunggu pemberitahuan titik pulang.',
+   'Latih melayang, lintasan kotak,',
+   'lalu pendaratan tepat sasaran.',
+   'Setelah mendarat, matikan drone dahulu, baru remote.']},
+ {bab:'7',part:'B',style:'Whiteboard',dur:14,n:[
+   'Keadaan darurat. Tekan Pause,',
+   'nilai keadaan, lalu putuskan.',
+   'Baterai lemah: konfirmasi pulang, jangan menunda.',
+   'Sinyal hilang: tetap di tempat, arahkan antena,',
+   'biarkan tindakan yang sudah diatur berjalan.',
+   'Mode ATTI: kendalikan hanyutan dan segera mendarat.']},
+ {bab:'8',part:'B',style:'Technical',dur:11,n:[
+   'Setelah terbang, periksa fisik,',
+   'bersihkan, catat penerbangan.',
+   'Isi baterai pada suhu lima sampai empat puluh derajat,',
+   'dan sebelum diangkut turunkan dayanya sampai tiga puluh persen.']},
+ {bab:'9',part:'C',style:'Isometric',dur:12,n:[
+   'Siang hari, silau dan panas adalah lawan.',
+   'Cahaya sangat terang membuat fitur otomatis kurang andal.',
+   'Tetapkan pengamat, lindungi perangkat dari terik,',
+   'dan pulang lebih awal saat angin menguat.']},
+ {bab:'10',part:'C',style:'Isometric',dur:13,n:[
+   'Malam hari menuntut izin',
+   'dan penilaian keselamatan tersendiri.',
+   'Sistem pandang tidak tersedia saat terbang malam.',
+   'Survei lokasi saat terang, catat rintangan,',
+   'terbang pelan dan dekat,',
+   'dan jangan mengandalkan penghindaran otomatis.']},
+ {bab:'11',part:'C',style:'Isometric',dur:10,n:[
+   'Untuk pengambilan gambar,',
+   'mulai dari penerbangan yang stabil:',
+   'mode Cine, gerakan halus,',
+   'pengaturan diperiksa sebelum merekam,',
+   'dan rekam hanya objek yang tercantum dalam penugasan.']},
+ {bab:'12',part:'D',style:'Whiteboard',dur:16,n:[
+   'Risiko dikelola sebelum baling-baling berputar.',
+   'Nilai bahaya, tetapkan pengendalian,',
+   'bagi peran pilot, pengamat, dan petugas area.',
+   'Periksa diri dengan IMSAFE:',
+   'sakit, obat, tekanan, alkohol, lelah, emosi.',
+   'Satu kata, berhenti, berlaku bagi siapa pun di tim.']},
+ {bab:'13',part:'D',style:'Technical',dur:14,n:[
+   'Perawatan dan pemecahan masalah.',
+   'Operator merawat dan melapor;',
+   'pembongkaran diserahkan kepada teknisi resmi.',
+   'Gimbal melayang: kalibrasi IMU dan kompas.',
+   'Baterai bengkak, baling-baling retak,',
+   'atau drone pernah jatuh: tarik dari pemakaian.']},
+ {bab:'14',part:'E',style:'Tabletop',dur:15,n:[
+   'Aplikasi DJI Fly menentukan separuh keselamatan.',
+   'Di menu Safety: tindakan hindar rintangan, tinggi pulang,',
+   'tindakan saat sinyal hilang, batas tinggi dan jarak.',
+   'Di Control: fungsi tombol dan mode stik.',
+   'Tanpa masuk akun, tinggi dibatasi tiga puluh meter.']},
+ {bab:'15',part:'E',style:'Technical',dur:10,n:[
+   'Transmisi O4 Plus menjangkau jauh,',
+   'tetapi jarak kerja dibatasi pandangan mata.',
+   'Naikkan ketinggian sebelum menambah jarak,',
+   'hadapkan antena ke drone,',
+   'dan jangan menunggu sampai sambungan putus.']},
+ {bab:'16',part:'F',style:'Whiteboard',dur:15,n:[
+   'Legalitas. Pengoperasian tunduk pada',
+   'PM tiga puluh tujuh tahun dua ribu dua puluh',
+   'dan PKPS Bagian seratus tujuh.',
+   'Sertifikat remote pilot, pendaftaran wahana,',
+   'dan persetujuan operasi diurus melalui portal SIDOPI GO.',
+   'Kedudukan drone satuan dipastikan komandan.']},
+ {bab:'17',part:'F',style:'Isometric',dur:12,n:[
+   'Kemampuan dibangun bertahap: teori,',
+   'simulator, lalu lapangan dengan pendamping.',
+   'Dua belas sesi, naik tingkat',
+   'hanya setelah tingkat sebelumnya tuntas,',
+   'dan latihan penyegaran setelah tiga puluh hari tidak terbang.']},
+ {bab:'18',part:'F',style:'Whiteboard',dur:10,n:[
+   'Latihan meja menguji keputusan tanpa menerbangkan drone:',
+   'baterai lemah di jarak jauh,',
+   'sinyal hilang di balik bukit,',
+   'hujan di tengah tugas.']},
+ {bab:'19',part:'F',style:'Whiteboard',dur:8,n:[
+   'Tutup dengan uji kompetensi: teori dan praktik.',
+   'Terbang aman, terbang sah, dan amankan datanya.']}
+];
+const PARTS={A:'PENGENALAN & KESELAMATAN',B:'PERSIAPAN & PENGOPERASIAN',C:'OPERASIONAL & PEMANFAATAN',D:'RISIKO & TROUBLESHOOTING',E:'APLIKASI & SISTEM',F:'LEGALITAS, LATIHAN & EVALUASI'};
+/*CUES_END*/
+
+/* Durasi nyata tiap adegan, diukur dari rekaman suara ElevenLabs (284,68 detik).
+   s.dur tetap durasi rancangan: animasi diregangkan dengan rasio dur/real,
+   sehingga seluruh pengaturan waktu di dalam adegan tetap berlaku. */
+const REAL=[13.8,19.75,15.12,14.55,15.96,17.04,19.62,11.64,12.42,14.68,11.4,21.15,17.43,18.3,13.03,18.51,15.74,9.11,5.41];
+let acc=0;SCENES.forEach(function(s,i){s.real=REAL[i];s.t0=acc;acc+=s.real;s.t1=acc});
+const TOTAL=284.68;
+SCENES[SCENES.length-1].t1=TOTAL;
+SCENES[SCENES.length-1].real=TOTAL-SCENES[SCENES.length-1].t0;
+
+/* Tabel subtitle: [mulai, selesai, teks, adegan].
+   Waktunya diambil dari batas jeda yang terdeteksi pada berkas suara,
+   jadi tiap kalimat muncul bersamaan dengan kalimat yang dibacakan. */
+const CUETABLE=[[0,2.22,"Drone DJI Mavic 4 Pro.",0],[2.76,5.62,"Empat menit untuk merangkum sembilan belas bab modul.",0],[6.31,8.4,"Satu aturan mendahului semuanya:",0],[8.92,13.16,"jangan terbang sebelum ada izin satuan dan lokasi dinyatakan boleh.",0],[13.8,16.05,"Mavic 4 Pro adalah drone sipil.",1],[16.62,19.11,"Manual pabrikan melarang penggunaan untuk",1],[19.11,21.79,"operasi militer atau penyelidikan tanpa izin.",1],[22.28,25.09,"Di ruang udara tidak dikendalikan, batas tinggi",1],[25.09,27.55,"seratus dua puluh meter tanpa persetujuan;",1],[28.12,30.31,"di KKOP perlu persetujuan;",1],[30.84,32.89,"drone selalu dalam pandangan mata.",1],[33.55,38.73,"Kenali pesawatnya: LiDAR depan, sensor pandang segala arah, gimbal",2],[38.73,41.92,"tiga kamera, baterai pintar, kartu memori.",2],[42.47,45.39,"Berat sekitar seribu enam puluh tiga gram, terbang",2],[45.39,48.14,"maksimum lima puluh satu menit pada kondisi uji.",2],[48.67,51.26,"Pada remote, delapan kendali wajib hafal;",3],[51.69,54.83,"yang terpenting tombol Pause, rem dan pulang.",3],[55.39,57.7,"Mode Normal dan Cine untuk latihan.",3],[58.17,62.66,"Mode Sport mematikan penghindar rintangan dan menuntut jarak rem tiga puluh meter.",3],[63.23,68.47,"Persiapan. Lepas pelindung, pasang baterai sampai berbunyi klik, periksa",4],[68.47,72.33,"baling-baling, isi penuh daya, bersihkan lensa dan sensor.",4],[72.84,75.77,"Di aplikasi, atur tindakan hindar rintangan,",4],[75.77,78.7,"batas tinggi, batas jarak, dan tinggi pulang.",4],[79.19,82.91,"Letakkan drone di permukaan datar dengan bagian belakang menghadap pilot.",5],[83.41,87.54,"Nyalakan motor, naik perlahan, tunggu pemberitahuan titik pulang.",5],[88.02,92.1,"Latih melayang, lintasan kotak, lalu pendaratan tepat sasaran.",5],[92.57,95.7,"Setelah mendarat, matikan drone dahulu, baru remote.",5],[96.22,100.71,"Keadaan darurat. Tekan Pause, nilai keadaan, lalu putuskan.",6],[101.21,104.43,"Baterai lemah: konfirmasi pulang, jangan menunda.",6],[104.92,105.97,"Sinyal hilang:",6],[106.12,110.91,"tetap di tempat, arahkan antena, biarkan tindakan yang sudah diatur berjalan.",6],[111.39,112.73,"Mode ATTI:",6],[113.18,115.33,"kendalikan hanyutan dan segera mendarat.",6],[115.85,119.89,"Setelah terbang, periksa fisik, bersihkan, catat penerbangan.",7],[120.35,123.67,"Isi baterai pada suhu lima sampai empat puluh derajat, dan",7],[123.67,126.99,"sebelum diangkut turunkan dayanya sampai tiga puluh persen.",7],[127.49,130.34,"Siang hari, silau dan panas adalah lawan.",8],[130.8,133.98,"Cahaya sangat terang membuat fitur otomatis kurang andal.",8],[134.41,136.76,"Tetapkan pengamat, lindungi perangkat dari",8],[136.76,139.39,"terik, dan pulang lebih awal saat angin menguat.",8],[139.91,143.45,"Malam hari menuntut izin dan penilaian keselamatan tersendiri.",9],[143.9,146.59,"Sistem pandang tidak tersedia saat terbang malam.",9],[147.07,150.62,"Survei lokasi saat terang, catat rintangan, terbang pelan",9],[150.62,154.11,"dan dekat, dan jangan mengandalkan penghindaran otomatis.",9],[154.6,157.85,"Untuk pengambilan gambar, mulai dari penerbangan yang stabil:",10],[158.31,161.71,"mode Cine, gerakan halus, pengaturan diperiksa sebelum",10],[161.71,165.53,"merekam, dan rekam hanya objek yang tercantum dalam penugasan.",10],[166,169.67,"Risiko dikelola sebelum baling-baling berputar.",11],[170.11,174.74,"Nilai bahaya, tetapkan pengendalian, bagi peran pilot, pengamat, dan petugas area.",11],[175.24,177.8,"Periksa diri dengan IMSAFE:",11],[178.28,182.24,"sakit, obat, tekanan, alkohol, lelah, emosi.",11],[182.71,186.66,"Satu kata, berhenti, berlaku bagi siapa pun di tim.",11],[187.15,189.04,"Perawatan dan pemecahan masalah.",12],[189.47,191.32,"Operator merawat dan melapor;",12],[191.78,194.3,"pembongkaran diserahkan kepada teknisi resmi.",12],[194.75,196.03,"Gimbal melayang:",12],[196.03,198.04,"kalibrasi IMU dan kompas.",12],[198.04,202.6,"Baterai bengkak, baling-baling retak, atau drone pernah jatuh:",12],[203.01,204.18,"tarik dari pemakaian.",12],[204.58,208.2,"Aplikasi DJI Fly menentukan separuh keselamatan.",13],[208.2,209.33,"Di menu Safety:",13],[209.33,212.95,"tindakan hindar rintangan, tinggi pulang, tindakan",13],[212.95,216.01,"saat sinyal hilang, batas tinggi dan jarak.",13],[216.41,218.95,"Di Control: fungsi tombol dan mode stik.",13],[219.38,222.88,"Tanpa masuk akun, tinggi dibatasi tiga puluh meter.",13],[222.88,228.23,"Transmisi O4 Plus menjangkau jauh, tetapi jarak kerja dibatasi pandangan mata.",14],[228.23,232.02,"Naikkan ketinggian sebelum menambah jarak, hadapkan antena",14],[232.02,235.42,"ke drone, dan jangan menunggu sampai sambungan putus.",14],[235.91,240.86,"Legalitas. Pengoperasian tunduk pada PM tiga puluh tujuh tahun",15],[240.86,244.3,"dua ribu dua puluh dan PKPS Bagian seratus tujuh.",15],[244.3,247.75,"Sertifikat remote pilot, pendaftaran wahana, dan",15],[247.75,251.4,"persetujuan operasi diurus melalui portal SIDOPI GO.",15],[251.4,254.02,"Kedudukan drone satuan dipastikan komandan.",15],[254.43,255.88,"Kemampuan dibangun bertahap:",16],[256.36,261.02,"teori, simulator, lalu lapangan dengan pendamping.",16],[261.45,265.58,"Dua belas sesi, naik tingkat hanya setelah tingkat sebelumnya",16],[265.58,270.16,"tuntas, dan latihan penyegaran setelah tiga puluh hari tidak terbang.",16],[270.16,273.89,"Latihan meja menguji keputusan tanpa menerbangkan drone:",17],[273.89,279.27,"baterai lemah di jarak jauh, sinyal hilang di balik bukit, hujan di tengah tugas.",17],[279.27,280.73,"Tutup dengan uji kompetensi:",18],[281.13,284.68,"teori dan praktik. Terbang aman, terbang sah, dan amankan datanya.",18]];
+const CUES=CUETABLE.map(function(c){return {start:c[0],end:c[1],text:c[2]}});
+
+/* ============================ PEMBANGUN ADEGAN ============================ */
+const BUILD=[];
+
+/* 1 — Whiteboard: judul & satu aturan */
+BUILD.push(function(s,A){
+  bgBoard(s);
+  const t1=T(s,180,320,'DRONE DJI MAVIC 4 PRO',{size:104,fill:WB.ink,cls:'hand'});
+  A.write(t1,.3,2.6);
+  const t2=T(s,180,400,'Ringkasan 19 bab · 4 menit',{size:48,fill:WB.blue,cls:'hand'});
+  A.write(t2,2.6,4.0);
+  const u=hL(s,176,428,1120,434,{s:WB.blue,w:7});A.draw(u,4.0,4.6);
+  const t3=T(s,180,600,'SATU ATURAN LEBIH DAHULU',{size:54,fill:WB.ink,cls:'hand'});
+  A.write(t3,4.8,6.2);
+  const t4=T(s,180,700,'Jangan terbang sebelum:',{size:44,fill:WB.ink,cls:'hand'});
+  A.write(t4,6.2,7.0);
+  const b1=T(s,230,766,'1 · ada izin satuan',{size:46,fill:WB.red,cls:'hand'});A.write(b1,7.0,8.2);
+  const b2=T(s,230,846,'2 · lokasi dinyatakan boleh',{size:46,fill:WB.red,cls:'hand'});A.write(b2,8.3,9.6);
+  const box=hR(s,180,710,760,172,{s:WB.red,w:6});A.draw(box,9.6,10.9);
+  const d=droneTop(s,1560,700,2.0,{s:WB.ink,w:4,acc:WB.blue});A.fade(d,1.4,3.2);
+  const m=marker(s,WB.blue);A.pen(m,[{t:0,x:1120,y:330},{t:2.6,x:1180,y:420},{t:4.6,x:1150,y:470},{t:6.2,x:1020,y:640},{t:8.2,x:900,y:800},{t:9.6,x:960,y:900},{t:11,x:1020,y:940}]);
+});
+
+/* 2 — Whiteboard: drone sipil, batas tinggi, KKOP, VLOS */
+BUILD.push(function(s,A){
+  bgBoard(s);
+  const h=T(s,150,160,'Drone sipil — bukan alat tempur',{size:62,fill:WB.ink,cls:'hand'});A.write(h,.2,1.8);
+  const warn=G(s);
+  hR(warn,150,210,1180,112,{s:WB.red,w:6});
+  T(warn,185,285,'Manual melarang operasi militer / penyelidikan tanpa izin',{size:42,fill:WB.red,cls:'hand'});
+  A.fade(warn,1.8,3.4);
+  const gl=groundLine(s,858,{s:WB.ink,w:5});A.draw(gl,3.2,5.0);
+  /* batas 120 m */
+  const lim=G(s);
+  const dash=add(lim,'path',{d:wob(seg(150,520,1500,516),2),fill:'none',stroke:WB.blue,'stroke-width':6,'stroke-dasharray':'26 18','stroke-linecap':'round'});
+  T(lim,1520,506,'120 m',{size:52,fill:WB.blue,cls:'hand'});
+  T(lim,1520,556,'tanpa persetujuan',{size:30,fill:WB.blue,cls:'hand'});
+  A.fade(lim,5.0,6.6);
+  const arr=hArrow(s,186,856,186,536,{s:WB.blue,w:5});A.draw(arr,6.2,7.2);
+  /* KKOP */
+  const k=G(s);
+  hR(k,1040,566,420,290,{s:WB.red,w:6});
+  T(k,1070,628,'KKOP',{size:52,fill:WB.red,cls:'hand'});
+  T(k,1070,676,'perlu persetujuan',{size:32,fill:WB.red,cls:'hand'});
+  A.fade(k,7.4,9.0);
+  /* VLOS */
+  const v=G(s);eye(v,220,420,1.2,{s:WB.green,w:6});
+  T(v,290,434,'selalu dalam pandangan mata',{size:38,fill:WB.green,cls:'hand'});
+  A.fade(v,9.6,11.4);
+  const d=droneTop(s,700,650,1.4,{s:WB.ink,w:4,acc:WB.blue});A.fade(d,4.4,5.6);
+  A.raw(d,4.4,15,function(el,p){el.setAttribute('transform','translate(700,'+(650+Math.sin(p*7)*16).toFixed(1)+') scale(1.4)')});
+  const m=marker(s,WB.red);A.pen(m,[{t:0,x:1300,y:200},{t:1.8,x:1360,y:300},{t:3.4,x:1240,y:420},{t:5,x:1560,y:520},{t:6.6,x:260,y:700},{t:7.2,x:1120,y:600},{t:9,x:460,y:760},{t:11.4,x:980,y:880},{t:15,x:1060,y:940}]);
+});
+
+/* 3 — Technical: bagian pesawat + angka pokok */
+BUILD.push(function(s,A){
+  bgTech(s);techHead(s,'Bagian pesawat','BAB 2 · PESAWAT & SPESIFIKASI');
+  const d=droneTop(s,760,600,3.0,{s:TK.line,w:3.4,acc:TK.acc});A.draw(d,.3,3.2);
+  const items=[
+    [1,'LiDAR depan',718,430,470,330],
+    [2,'Sensor pandang segala arah',940,520,1250,470],
+    [3,'Gimbal tiga kamera',760,712,1250,730],
+    [4,'Baterai pintar',760,590,400,600],
+    [5,'Kartu memori',706,662,352,790]
+  ];
+  items.forEach(function(it,i){
+    const g=G(s);
+    leader(g,it[2],it[3],it[4],it[5],TK.acc);
+    numTag(g,it[4]+(it[4]>900?24:-24),it[5],it[0],TK.acc);
+    T(g,it[4]+(it[4]>900?56:-56),it[5]+9,it[1],{size:30,fill:TK.line,anchor:it[4]>900?'start':'end',cls:'mono'});
+    A.fade(g,3.0+i*.62,3.9+i*.62);
+  });
+  const st=G(s);
+  hRectTech(st,1420,700,400,180);
+  const n1=T(st,1452,776,'0',{size:58,fill:TK.acc,cls:'mono',weight:600});
+  T(st,1452,814,'gram (berat lepas landas)',{size:24,fill:TK.dim,cls:'mono'});
+  const n2=T(st,1452,864,'0',{size:40,fill:C.green,cls:'mono',weight:600});
+  A.fade(st,7.2,8.0);A.count(n1,7.6,9.6,0,1063);A.count(n2,9.4,11.2,0,51,' menit maks.');
+});
+function hRectTech(p,x,y,w,h){add(p,'rect',{x:x,y:y,width:w,height:h,rx:8,fill:'#1b2029',stroke:'#2d3545','stroke-width':1.6});return p}
+
+/* 4 — Technical: remote, delapan kendali, mode */
+BUILD.push(function(s,A){
+  bgTech(s);techHead(s,'Remote & mode penerbangan','BAB 3 & 4 · KENDALI');
+  const r=remote(s,620,560,2.3,{s:TK.line,w:3.4,acc:TK.acc});A.draw(r,.3,2.6);
+  const ctr=[['1','Stik kiri',-170,84],['2','Stik kanan',170,84],['3','Pause',-60,-130],['4','Pulang otomatis',60,-130],
+             ['5','Saklar mode',-215,-124],['6','Rekam',215,-124],['7','Roda gimbal',-250,-6],['8','Daya',250,-6]];
+  ctr.forEach(function(c,i){
+    const x=620+c[2]*1.0,y=560+c[3]*1.0,g=G(s);
+    add(g,'circle',{cx:x,cy:y,r:16,fill:'none',stroke:C.yellow,'stroke-width':2.6});
+    T(g,x,y+8,c[0],{size:19,fill:C.yellow,anchor:'middle',cls:'mono',weight:600});
+    A.pop(g,2.4+i*.3,2.9+i*.3,x,y);
+  });
+  const lst=G(s);
+  T(lst,1180,262,'DELAPAN KENDALI WAJIB HAFAL',{size:27,fill:TK.dim,cls:'mono',ls:3});
+  ctr.forEach(function(c,i){T(lst,1180,310+i*40,c[0]+'  '+c[1],{size:29,fill:TK.line,cls:'mono'})});
+  A.fade(lst,2.4,3.4);
+  const hi=G(s);
+  hRectTech(hi,1160,596,660,76);
+  T(hi,1186,644,'Paling penting: Pause → rem & tahan',{size:31,fill:C.green,cls:'mono'});
+  A.fade(hi,5.6,6.4);
+  const md=G(s);
+  [['C','Cine','halus, lambat',C.green],['N','Normal','latihan harian',TK.acc],['S','Sport','TANPA hindar rintangan · jarak rem ± 30 m',C.red]].forEach(function(m,i){
+    const y=734+i*74,g=G(md);
+    add(g,'rect',{x:1160,y:y-44,width:64,height:64,rx:8,fill:'none',stroke:m[3],'stroke-width':2.6});
+    T(g,1192,y-2,m[0],{size:34,fill:m[3],anchor:'middle',cls:'mono',weight:600});
+    T(g,1246,y-16,m[1],{size:32,fill:TK.line,cls:'mono'});
+    T(g,1246,y+14,m[2],{size:24,fill:m[3]==C.red?C.red:TK.dim,cls:'mono'});
+  });
+  A.fade(md,7.0,8.2);
+});
+
+/* 5 — Technical: daftar periksa + pengaturan aplikasi */
+BUILD.push(function(s,A){
+  bgTech(s);techHead(s,'Daftar periksa pra-terbang','BAB 5 · PERSIAPAN');
+  const rows=['Lepas pelindung gimbal','Pasang baterai sampai klik','Periksa baling-baling','Daya baterai & remote penuh','Bersihkan lensa dan sensor','Kartu memori terpasang'];
+  rows.forEach(function(t,i){
+    const y=320+i*96,g=G(s);
+    add(g,'rect',{x:140,y:y-44,width:58,height:58,rx:8,fill:'none',stroke:TK.dim,'stroke-width':2.4});
+    T(g,222,y,t,{size:36,fill:TK.line,cls:'mono'});
+    const ck=hCheck(g,150,y-36,44,{s:C.green,w:6});
+    A.fade(g,.2+i*.2,.8+i*.2);A.draw(ck,1.6+i*1.25,2.3+i*1.25);
+  });
+  const pan=G(s);
+  hRectTech(pan,1120,280,680,470);
+  T(pan,1156,340,'PENGATURAN APLIKASI',{size:26,fill:TK.dim,cls:'mono',ls:3});
+  [['Hindar rintangan','Rem / Mengitari'],['Batas tinggi','sesuai izin'],['Batas jarak','sesuai tugas'],['Tinggi pulang','di atas rintangan']].forEach(function(r,i){
+    const y=420+i*82,g=G(pan);
+    T(g,1156,y,r[0],{size:30,fill:TK.line,cls:'mono'});
+    T(g,1764,y,r[1],{size:28,fill:TK.acc,anchor:'end',cls:'mono'});
+    add(g,'line',{x1:1156,y1:y+18,x2:1764,y2:y+18,stroke:'#2d3545','stroke-width':1.4});
+  });
+  A.fade(pan,8.4,9.6);
+  const w=T(s,1120,840,'Atur sebelum lepas landas, bukan saat terbang.',{size:32,fill:C.yellow,cls:'mono'});
+  A.fade(w,12.2,13.4);
+});
+
+/* 6 — Isometric: lepas landas, lintasan, pendaratan */
+BUILD.push(function(s,A){
+  bgIso(s);isoHead(s,'Terbang & mendarat','BAB 6 · PROSEDUR DASAR');
+  const ox=1290,oy=610,U=95;
+  function at(wx,wy,z){const a=iso(wx,wy,z);return [ox+a[0],oy+a[1]]}
+  const fld=G(s);
+  for(let x=0;x<5;x++)for(let y=0;y<5;y++)tile(fld,ox,oy,x-2,y-2,U,((x+y)%2)?IS.gnd:IS.gnd2);
+  A.fade(fld,.2,1.4);
+  /* titik lepas landas */
+  const pad=G(s);tile(pad,ox,oy,0,0,U,'#e7d9bb',{s:IS.ink,w:3});
+  A.fade(pad,1.2,2.0);
+  /* lintasan kotak pada ketinggian */
+  const ALT=210,R=150;
+  const corners=[[-R,-R],[R,-R],[R,R],[-R,R]];
+  const pathPts=corners.map(function(c){return at(c[0],c[1],ALT)});
+  const trk=add(s,'path',{d:'M '+pathPts.map(function(p){return p[0].toFixed(0)+' '+p[1].toFixed(0)}).join(' L ')+' Z',
+    fill:'none',stroke:C.blue,'stroke-width':4,'stroke-dasharray':'16 13',opacity:0});
+  A.fade(trk,5.6,6.6);
+  /* pilot */
+  const pp=G(s);figure(pp,ox-470,oy+120,1.4,IS.ink);T(pp,ox-470,oy+176,'PILOT',{size:22,fill:IS.dim,anchor:'middle',cls:'mono'});
+  A.rise(pp,2.0,3.0,26);
+  /* drone: naik → lintasan → kembali → turun */
+  const C0=at(0,0,0),CA=at(0,0,ALT);
+  const dr=droneTop(s,C0[0],C0[1]-30,1.2,{s:IS.ink,w:3.6,acc:C.green});
+  A.fade(dr,2.4,3.0);
+  A.raw(dr,0,16,function(el,p){
+    const tt=p*16;let x,y;
+    if(tt<2.6){x=C0[0];y=C0[1]-30}
+    else if(tt<5.6){const q=ez((tt-2.6)/3);x=lerp(C0[0],CA[0],q);y=lerp(C0[1]-30,CA[1],q)}
+    else if(tt<6.6){x=CA[0];y=CA[1]}
+    else if(tt<12.0){const u=(tt-6.6)/5.4,k=u*4,i=Math.min(3,Math.floor(k)),f=k-i;
+      const a=pathPts[i],b=pathPts[(i+1)%4];x=lerp(a[0],b[0],f);y=lerp(a[1],b[1],f)}
+    else if(tt<13.2){const q=ez((tt-12)/1.2);x=lerp(pathPts[0][0],CA[0],q);y=lerp(pathPts[0][1],CA[1],q)}
+    else{const q=ez(Math.min(1,(tt-13.2)/1.8));x=lerp(CA[0],C0[0],q);y=lerp(CA[1],C0[1]-26,q)}
+    el.setAttribute('transform','translate('+x.toFixed(1)+','+(y+Math.sin(tt*6)*4).toFixed(1)+') scale(1.2)')});
+  /* langkah */
+  const st=G(s);
+  ['1 · Permukaan datar, buritan ke pilot','2 · Nyalakan motor, naik perlahan','3 · Tunggu titik pulang terekam','4 · Melayang, lalu lintasan kotak','5 · Mendarat tepat sasaran','6 · Matikan drone dahulu, baru remote'].forEach(function(t,i){
+    const g=G(st);T(g,120,286+i*74,t,{size:33,fill:IS.ink});A.rise(g,1.0+i*2.1,1.9+i*2.1,22)});
+  const lnd=hC(s,C0[0],C0[1]+4,74,{s:C.green,w:5,ry:42});A.draw(lnd,13.2,14.6);
+  const lb=T(s,C0[0],C0[1]+118,'TITIK LEPAS LANDAS & PENDARATAN',{size:23,fill:IS.dim,anchor:'middle',cls:'mono',ls:1});
+  A.fade(lb,1.8,2.6);
+});
+
+/* 7 — Whiteboard: alur darurat */
+BUILD.push(function(s,A){
+  bgBoard(s);
+  const h=T(s,140,150,'Keadaan darurat',{size:66,fill:WB.ink,cls:'hand'});A.write(h,.2,1.4);
+  const p1=G(s);hR(p1,140,230,460,130,{s:WB.red,w:7});T(p1,185,312,'TEKAN  PAUSE',{size:54,fill:WB.red,cls:'hand'});
+  A.draw(p1,1.2,2.8);
+  const ar=hArrow(s,370,370,370,450,{s:WB.ink,w:5});A.draw(ar,2.6,3.2);
+  const p2=G(s);hR(p2,140,460,460,120,{s:WB.ink,w:6});T(p2,180,535,'Nilai keadaan',{size:48,fill:WB.ink,cls:'hand'});
+  A.draw(p2,3.0,4.2);
+  const ar2=hArrow(s,600,520,730,520,{s:WB.ink,w:5});A.draw(ar2,4.0,4.6);
+  const cases=[
+    ['Baterai lemah','Konfirmasi pulang. Jangan menunda.',WB.red,215],
+    ['Sinyal hilang','Tetap di tempat, arahkan antena.',C.yellow,450],
+    ['Mode ATTI','Kendalikan hanyutan, segera mendarat.',WB.blue,685]
+  ];
+  cases.forEach(function(c,i){
+    const g=G(s),y=c[3];
+    hR(g,760,y,1020,180,{s:c[2],w:6});
+    T(g,800,y+72,c[0],{size:48,fill:c[2],cls:'hand'});
+    T(g,800,y+136,c[1],{size:36,fill:WB.ink,cls:'hand'});
+    A.fade(g,4.6+i*2.6,5.8+i*2.6);
+  });
+  const note=T(s,140,700,'Biarkan tindakan yang',{size:40,fill:WB.green,cls:'hand'});A.write(note,11.0,12.0);
+  const note2=T(s,140,760,'sudah diatur berjalan.',{size:40,fill:WB.green,cls:'hand'});A.write(note2,12.0,13.0);
+  const m=marker(s,WB.red);A.pen(m,[{t:0,x:640,y:160},{t:2.8,x:620,y:330},{t:4.2,x:620,y:560},{t:5.8,x:1810,y:280},{t:8.4,x:1810,y:510},{t:11,x:1810,y:740},{t:13,x:560,y:760},{t:14,x:600,y:830}]);
+});
+
+/* 8 — Technical: pasca-terbang */
+BUILD.push(function(s,A){
+  bgTech(s);techHead(s,'Pasca-terbang & penyimpanan','BAB 8 · PERAWATAN HARIAN');
+  const cards=[['Periksa fisik','lengan, baling-baling, lensa'],['Bersihkan','debu, air, pasir'],['Catat penerbangan','jam, lokasi, kejadian'],['Simpan rapi','tas, pelindung gimbal']];
+  cards.forEach(function(c,i){
+    const x=130+i*440,g=G(s);
+    hRectTech(g,x,300,400,200);
+    numTag(g,x+54,360,i+1,TK.acc);
+    T(g,x+30,436,c[0],{size:36,fill:TK.line,cls:'mono'});
+    T(g,x+30,478,c[1],{size:24,fill:TK.dim,cls:'mono'});
+    A.rise(g,.2+i*.7,1.0+i*.7,24);
+  });
+  /* suhu pengisian */
+  const th=G(s);
+  add(th,'rect',{x:180,y:640,width:760,height:26,rx:13,fill:'#232a35'});
+  add(th,'rect',{x:300,y:640,width:420,height:26,rx:13,fill:C.green});
+  T(th,180,712,'5 °C',{size:28,fill:TK.dim,anchor:'middle',cls:'mono'});
+  T(th,940,712,'40 °C',{size:28,fill:TK.dim,anchor:'middle',cls:'mono'});
+  T(th,510,620,'rentang pengisian baterai',{size:30,fill:C.green,anchor:'middle',cls:'mono'});
+  A.fade(th,4.4,5.6);
+  /* 30% untuk angkut */
+  const bt=G(s);
+  batt(bt,1320,660,2.4,.3,{s:TK.line});
+  const pc=T(bt,1320,800,'30%',{size:56,fill:C.yellow,anchor:'middle',cls:'mono',weight:600});
+  T(bt,1320,848,'daya saat diangkut / disimpan',{size:26,fill:TK.dim,anchor:'middle',cls:'mono'});
+  A.fade(bt,7.0,8.0);A.count(pc,7.6,9.4,100,30,'%');
+});
+
+/* 9 — Isometric: operasi siang */
+BUILD.push(function(s,A){
+  bgIso(s);isoHead(s,'Operasi siang','BAB 9 · SILAU, PANAS, ANGIN');
+  const ox=1180,oy=580;
+  const fld=G(s);for(let x=0;x<5;x++)for(let y=0;y<5;y++)tile(fld,ox,oy,x-2,y-2,120,((x+y)%2)?IS.gnd:IS.gnd2);
+  A.fade(fld,.2,1.2);
+  const sun=G(s);hC(sun,1620,210,66,{s:C.yellow,w:7});
+  for(let i=0;i<8;i++){const a=i*Math.PI/4;hL(sun,1620+Math.cos(a)*86,210+Math.sin(a)*86,1620+Math.cos(a)*124,210+Math.sin(a)*124,{s:C.yellow,w:6})}
+  A.fade(sun,1.0,2.2);
+  const d=droneTop(s,ox-40,oy-300,1.4,{s:IS.ink,w:4,acc:C.green});A.fade(d,1.6,2.6);
+  A.raw(d,1.6,12,function(el,p){el.setAttribute('transform','translate('+(ox-40+Math.sin(p*5)*26)+','+(oy-300+Math.cos(p*6)*14).toFixed(1)+') scale(1.4)')});
+  const pp=G(s);figure(pp,ox-300,oy+150,1.5,IS.ink);T(pp,ox-300,oy+210,'PILOT',{size:22,fill:IS.dim,anchor:'middle',cls:'mono'});A.rise(pp,2.2,3.0,26);
+  const ob=G(s);figure(ob,ox-120,oy+230,1.5,C.green);T(ob,ox-120,oy+290,'PENGAMAT',{size:22,fill:C.green,anchor:'middle',cls:'mono'});A.rise(ob,4.6,5.6,26);
+  const wind=G(s);
+  for(let i=0;i<3;i++){const y=330+i*54;hArrow(wind,200,y,470+i*40,y-10,{s:IS.dim,w:5,head:16})}
+  T(wind,200,300,'ANGIN MENGUAT → PULANG LEBIH AWAL',{size:26,fill:IS.dim,cls:'mono',ls:1});
+  A.fade(wind,8.4,9.6);
+  const pts=['Silau menurunkan keandalan fitur otomatis','Tetapkan pengamat terpisah','Lindungi remote & baterai dari terik'];
+  pts.forEach(function(t,i){const g=G(s);T(g,160,600+i*70,'· '+t,{size:34,fill:IS.ink});A.rise(g,3.0+i*2.4,3.9+i*2.4,20)});
+});
+
+/* 10 — Isometric: operasi malam */
+BUILD.push(function(s,A){
+  const night=add(s,'rect',{x:0,y:0,width:W,height:H,fill:'#1c2230'});
+  bgIsoNight(s);
+  T(s,120,132,'Operasi malam',{size:54,fill:'#e7ecf5',weight:600,cls:'disp'});
+  T(s,120,176,'BAB 10 · IZIN & PENILAIAN TERSENDIRI',{size:26,fill:'#8d99ad',cls:'mono',ls:2});
+  const ox=1180,oy=600;
+  const fld=G(s);for(let x=0;x<5;x++)for(let y=0;y<5;y++)tile(fld,ox,oy,x-2,y-2,118,((x+y)%2)?'#2b3444':'#243040');
+  A.fade(fld,.2,1.2);
+  /* kerucut survei siang yang ditumpangkan */
+  const surv=G(s);
+  add(surv,'path',{d:'M '+(ox-40)+' '+(oy-320)+' L '+(ox-330)+' '+(oy+40)+' L '+(ox+250)+' '+(oy+40)+' Z',fill:C.yellow,opacity:.14});
+  T(surv,ox-40,oy+190,'SURVEI SAAT TERANG · CATAT RINTANGAN',{size:26,fill:C.yellow,anchor:'middle',cls:'mono',ls:1});
+  A.fade(surv,5.6,7.0);
+  const d=droneTop(s,ox-40,oy-320,1.4,{s:'#dfe6f2',w:4,acc:C.red});A.fade(d,1.4,2.4);
+  const lights=G(s);
+  add(lights,'circle',{cx:ox-40,cy:oy-320,r:16,fill:C.red,opacity:.85});
+  add(lights,'circle',{cx:ox-40,cy:oy-320,r:44,fill:C.red,opacity:.18});
+  A.raw(lights,1.4,13,function(el,p){el.style.opacity=(.55+.45*Math.abs(Math.sin(p*26))).toFixed(2)});
+  const noVis=G(s);
+  hRectDark(noVis,110,300,760,120);
+  T(noVis,146,372,'Sistem pandang TIDAK tersedia',{size:40,fill:C.red,cls:'mono'});
+  A.fade(noVis,3.0,4.2);
+  const pts=['Terbang pelan dan dekat','Jangan andalkan penghindaran otomatis','Izin & penilaian keselamatan tersendiri'];
+  pts.forEach(function(t,i){const g=G(s);T(g,146,500+i*72,'· '+t,{size:34,fill:'#d7deea'});A.rise(g,4.4+i*2.2,5.3+i*2.2,20)});
+  const ob=G(s);figure(ob,ox-480,oy+100,1.4,'#cfd8e6');T(ob,ox-480,oy+156,'PILOT + PENGAMAT',{size:22,fill:'#8d99ad',anchor:'middle',cls:'mono'});A.rise(ob,2.4,3.4,26);
+});
+function bgIsoNight(s){const g=G(s);g.setAttribute('opacity','.4');
+  for(let i=-6;i<34;i++){const a=iso(i*120,-900,0),b=iso(i*120,2400,0);add(g,'line',{x1:960+a[0],y1:600+a[1],x2:960+b[0],y2:600+b[1],stroke:'#2e3a4c','stroke-width':1.4})}
+  for(let j=-6;j<34;j++){const a=iso(-900,j*120,0),b=iso(2400,j*120,0);add(g,'line',{x1:960+a[0],y1:600+a[1],x2:960+b[0],y2:600+b[1],stroke:'#2e3a4c','stroke-width':1.4})}
+  return s}
+function hRectDark(p,x,y,w,h){add(p,'rect',{x:x,y:y,width:w,height:h,rx:8,fill:'#232c3a',stroke:'#38445a','stroke-width':1.6});return p}
+
+/* 11 — Isometric: fotografi & videografi */
+BUILD.push(function(s,A){
+  bgIso(s);isoHead(s,'Fotografi & videografi','BAB 11 · MULAI DARI TERBANG STABIL');
+  const ox=1180,oy=600;
+  const fld=G(s);for(let x=0;x<4;x++)for(let y=0;y<4;y++)tile(fld,ox,oy,x-2,y-2,120,((x+y)%2)?IS.gnd:IS.gnd2);
+  A.fade(fld,.2,1.0);
+  const obj=isoBox(s,ox,oy,-1,-1,0,120,150);A.rise(obj,.8,1.8,30);
+  /* orbit */
+  const path=add(s,'ellipse',{cx:ox,cy:oy-120,rx:330,ry:150,fill:'none',stroke:C.blue,'stroke-width':4,'stroke-dasharray':'18 14',opacity:0});
+  A.fade(path,1.6,2.6);
+  const d=droneTop(s,ox,oy-270,1.3,{s:IS.ink,w:4,acc:C.blue});A.fade(d,1.8,2.6);
+  A.raw(d,2.2,10,function(el,p){const a=-Math.PI/2+p*Math.PI*1.6;
+    el.setAttribute('transform','translate('+(ox+Math.cos(a)*330).toFixed(1)+','+(oy-120+Math.sin(a)*150).toFixed(1)+') scale(1.3)')});
+  const fr=G(s);
+  add(fr,'rect',{x:ox-180,y:oy-400,width:360,height:220,rx:6,fill:'none',stroke:IS.ink,'stroke-width':4});
+  [[-180,-400],[180,-400],[-180,-180],[180,-180]].forEach(function(c){
+    add(fr,'rect',{x:ox+c[0]-9,y:oy+c[1]-9,width:18,height:18,fill:C.yellow})});
+  A.fade(fr,4.6,5.6);
+  const set=[['Mode Cine','gerakan halus'],['Pengaturan diperiksa','sebelum merekam'],['Objek sesuai penugasan','tidak lebih']];
+  set.forEach(function(c,i){
+    const g=G(s),y=420+i*140;
+    add(g,'rect',{x:130,y:y,width:520,height:110,rx:10,fill:'#e7dfd0',stroke:IS.dim,'stroke-width':2});
+    T(g,160,y+50,c[0],{size:34,fill:IS.ink});
+    T(g,160,y+88,c[1],{size:26,fill:IS.dim,cls:'mono'});
+    A.rise(g,1.2+i*2.3,2.1+i*2.3,22);
+  });
+});
+
+/* 12 — Whiteboard: risiko, peran, IMSAFE, berhenti */
+BUILD.push(function(s,A){
+  bgBoard(s);
+  const h=T(s,130,140,'Risiko dikelola sebelum baling-baling berputar',{size:54,fill:WB.ink,cls:'hand'});A.write(h,.2,2.0);
+  /* matriks risiko */
+  const mx=G(s);
+  for(let i=0;i<3;i++)for(let j=0;j<3;j++){
+    const col=(i+j<2)?WB.green:(i+j==2)?C.yellow:WB.red;
+    hR(mx,150+j*120,230+i*120,110,110,{s:col,w:5});
+  }
+  T(mx,150,208,'DAMPAK × KEMUNGKINAN',{size:26,fill:WB.ink,cls:'hand'});
+  A.draw(mx,1.6,4.0);
+  /* peran */
+  const rl=G(s);
+  [['PILOT',WB.blue],['PENGAMAT',WB.blue],['PETUGAS AREA',WB.blue]].forEach(function(r,i){
+    const y=672+i*80;hC(rl,330,y-12,205,{s:r[1],w:5,ry:38});
+    T(rl,330,y,r[0],{size:34,fill:r[1],anchor:'middle',cls:'hand'});
+  });
+  T(rl,140,614,'Bagi peran:',{size:40,fill:WB.ink,cls:'hand'});
+  A.fade(rl,4.4,6.4);
+  /* IMSAFE */
+  const im=G(s);
+  T(im,700,250,'IMSAFE',{size:62,fill:WB.red,cls:'hand'});
+  A.fade(im,6.6,7.4);
+  const letters=[['I','Illness · sakit'],['M','Medication · obat'],['S','Stress · tekanan'],['A','Alcohol · alkohol'],['F','Fatigue · lelah'],['E','Emotion · emosi']];
+  letters.forEach(function(l,i){
+    const g=G(s),y=330+i*78;
+    T(g,700,y,l[0],{size:48,fill:WB.red,cls:'hand'});
+    T(g,760,y,l[1],{size:40,fill:WB.ink,cls:'hand'});
+    A.write(g,7.2+i*1.1,8.0+i*1.1,{x:700,y:y-40,width:560,height:54});
+  });
+  /* BERHENTI */
+  const st=G(s);
+  hR(st,1300,676,500,190,{s:WB.red,w:9});
+  T(st,1550,772,'BERHENTI',{size:70,fill:WB.red,anchor:'middle',cls:'hand'});
+  T(st,1550,830,'siapa pun di tim boleh menyebutnya',{size:27,fill:WB.ink,anchor:'middle',cls:'hand'});
+  A.pop(st,13.6,15.4,1550,770);
+  const m=marker(s,WB.red);A.pen(m,[{t:0,x:1300,y:160},{t:2,x:460,y:300},{t:4,x:380,y:700},{t:6.4,x:700,y:260},{t:8,x:1280,y:380},{t:13.4,x:1280,y:760},{t:15.4,x:1800,y:860},{t:16,x:1840,y:900}]);
+});
+function WB_FIX(){return WB.red}
+
+/* 13 — Technical: perawatan & gejala */
+BUILD.push(function(s,A){
+  bgTech(s);techHead(s,'Perawatan & pemecahan masalah','BAB 13 · BATAS KEWENANGAN OPERATOR');
+  const sched=[['Setiap terbang','periksa baling-baling & lensa'],['Mingguan','bersihkan bodi, cek sambungan'],['Bulanan','kalibrasi IMU & kompas bila diminta'],['Tahunan / insiden','serahkan ke teknisi resmi']];
+  sched.forEach(function(r,i){
+    const y=300+i*98,g=G(s);
+    add(g,'line',{x1:130,y1:y+34,x2:930,y2:y+34,stroke:'#2d3545','stroke-width':1.6});
+    T(g,130,y,r[0],{size:34,fill:TK.acc,cls:'mono'});
+    T(g,130,y+26,r[1],{size:26,fill:TK.dim,cls:'mono'});
+    A.rise(g,.2+i*.8,1.0+i*.8,22);
+  });
+  const lim=G(s);
+  hRectTech(lim,130,710,800,110);
+  T(lim,164,778,'Operator merawat & melapor · tidak membongkar',{size:32,fill:C.yellow,cls:'mono'});
+  A.fade(lim,4.0,5.2);
+  const sym=[['Gimbal melayang','Kalibrasi IMU & kompas',C.yellow,false],['Baterai bengkak','Tarik dari pemakaian',C.red,true],['Baling-baling retak','Tarik dari pemakaian',C.red,true],['Pernah jatuh','Periksa penuh, tarik dahulu',C.red,true]];
+  sym.forEach(function(c,i){
+    const g=G(s),y=250+i*162;
+    hRectTech(g,1020,y,790,136);
+    T(g,1056,y+54,c[0],{size:33,fill:TK.line,cls:'mono'});
+    T(g,1056,y+100,c[1],{size:27,fill:c[2],cls:'mono'});
+    if(c[3])hCross(g,1704,y+42,52,{s:C.red,w:7});
+    A.fade(g,6.0+i*1.9,7.0+i*1.9);
+  });
+});
+
+/* 14 — Tabletop: DJI Fly */
+BUILD.push(function(s,A){
+  bgMat(s);
+  const cam=G(s);
+  /* kartu menu */
+  function card(x,y,w,h,title,rows,acc){
+    const g=G(cam);
+    add(g,'rect',{x:x+8,y:y+12,width:w,height:h,rx:16,fill:'#000',opacity:.1});
+    add(g,'rect',{x:x,y:y,width:w,height:h,rx:16,fill:TB.card,stroke:'#dcd7cd','stroke-width':2});
+    add(g,'rect',{x:x,y:y,width:w,height:9,rx:5,fill:acc});
+    T(g,x+34,y+78,title,{size:40,fill:TB.ink,weight:600,cls:'disp'});
+    rows.forEach(function(r,i){
+      const yy=y+140+i*72;
+      T(g,x+34,yy,r[0],{size:30,fill:TB.ink});
+      T(g,x+w-34,yy,r[1],{size:28,fill:acc,anchor:'end',cls:'mono'});
+      add(g,'line',{x1:x+34,y1:yy+20,x2:x+w-34,y2:yy+20,stroke:'#e7e2d8','stroke-width':2});
+    });
+    return g;
+  }
+  const c1=card(240,240,760,560,'Safety',[['Tindakan hindar rintangan','Rem'],['Tinggi pulang','di atas rintangan'],['Saat sinyal hilang','Pulang'],['Batas tinggi / jarak','sesuai izin'],['Kalibrasi kompas','bila diminta']],C.green);
+  const c2=card(1140,240,700,560,'Control',[['Fungsi tombol C1 / C2','pilih sendiri'],['Mode stik','Mode 2'],['Satuan','metrik'],['Mode penerbangan','C / N / S']],C.blue);
+  const c3=card(240,900,760,420,'Camera',[['Format','sesuai tugas'],['Kisi bantu','aktif'],['Histogram','aktif']],C.yellow);
+  const c4=card(1140,900,700,420,'About',[['Versi firmware','perbarui resmi'],['Nomor seri','catat di buku'],['Akun DJI','wajib masuk']],TB.dim);
+  A.fade(c1,.2,1.2);A.fade(c2,.6,1.6);A.fade(c3,1.0,2.0);A.fade(c4,1.4,2.4);
+  /* kamera meluncur antarkartu */
+  A.cam(cam,[{t:0,x:1020,y:640,k:.62},{t:2.4,x:620,y:470,k:1.12},{t:6.4,x:620,y:470,k:1.12},{t:8.0,x:1490,y:470,k:1.1},{t:11.0,x:1490,y:470,k:1.1},{t:12.4,x:1020,y:700,k:.6},{t:15,x:1020,y:700,k:.6}]);
+  /* peringatan tanpa akun */
+  const wn=G(s);
+  add(wn,'rect',{x:430,y:860,width:1060,height:120,rx:14,fill:'#fff6e8',stroke:C.yellow,'stroke-width':3});
+  T(wn,470,935,'Tanpa masuk akun: tinggi dibatasi 30 m',{size:44,fill:'#8a5d08',weight:600});
+  A.pop(wn,12.6,14.0,960,920);
+});
+
+/* 15 — Technical: transmisi & sinyal */
+BUILD.push(function(s,A){
+  bgTech(s);techHead(s,'Transmisi & disiplin sinyal','BAB 15 · O4+ · JARAK KERJA = PANDANGAN MATA');
+  const r=remote(s,300,750,1.3,{s:TK.line,w:3.2,acc:TK.acc});A.fade(r,.2,1.0);
+  /* kerucut pancaran */
+  const cone=add(s,'path',{d:'M 300 690 L 1110 400 L 1110 880 Z',fill:TK.acc,opacity:0});
+  A.raw(cone,.8,2.2,function(el,p){el.setAttribute('opacity',(ez(p)*.12).toFixed(3))});
+  const strong=T(s,620,536,'ZONA KUAT',{size:30,fill:C.green,anchor:'middle',cls:'mono',ls:2});A.fade(strong,1.8,2.6);
+  const weak=G(s);
+  add(weak,'path',{d:'M 1110 400 L 1250 368 L 1250 912 L 1110 880 Z',fill:C.red,opacity:.12});
+  T(weak,1180,350,'ZONA LEMAH',{size:26,fill:C.red,anchor:'middle',cls:'mono',ls:2});
+  A.fade(weak,2.4,3.4);
+  const d=droneTop(s,880,620,1.2,{s:TK.line,w:3.2,acc:TK.acc});A.fade(d,1.2,2.0);
+  A.raw(d,1.2,10,function(el,p){el.setAttribute('transform','translate(880,'+(620+Math.sin(p*9)*18).toFixed(1)+') scale(1.2)')});
+  const rules=[['Naikkan ketinggian','sebelum menambah jarak'],['Hadapkan antena','permukaan antena ke drone'],['Jangan menunggu','sampai sambungan putus']];
+  rules.forEach(function(c,i){
+    const g=G(s),y=300+i*170;
+    hRectTech(g,1300,y,560,140);
+    numTag(g,1352,y+50,i+1,TK.acc);
+    T(g,1392,y+60,c[0],{size:31,fill:TK.line,cls:'mono'});
+    T(g,1332,y+108,c[1],{size:23,fill:TK.dim,cls:'mono'});
+    A.rise(g,3.4+i*1.9,4.3+i*1.9,22);
+  });
+  const vl=G(s);eye(vl,230,288,1.1,{s:C.green,w:5});T(vl,300,300,'pandangan mata membatasi jarak kerja',{size:29,fill:C.green,cls:'mono'});
+  A.fade(vl,8.6,9.8);
+});
+
+/* 16 — Whiteboard: legalitas */
+BUILD.push(function(s,A){
+  bgBoard(s);
+  const h=T(s,130,150,'Legalitas pengoperasian',{size:62,fill:WB.ink,cls:'hand'});A.write(h,.2,1.6);
+  const reg=G(s);
+  T(reg,130,250,'PM 37 / 2020',{size:46,fill:WB.blue,cls:'hand'});
+  T(reg,130,320,'PKPS Bagian 107',{size:46,fill:WB.blue,cls:'hand'});
+  A.write(reg,1.4,3.2,{x:130,y:200,width:520,height:140});
+  const docs=[['Sertifikat remote pilot',430],['Pendaftaran wahana',560],['Persetujuan operasi',690]];
+  docs.forEach(function(c,i){
+    const g=G(s);
+    hR(g,130,c[1]-62,560,100,{s:WB.ink,w:5});
+    T(g,165,c[1],c[0],{size:38,fill:WB.ink,cls:'hand'});
+    A.draw(g,3.0+i*1.5,4.2+i*1.5);
+  });
+  const arrows=G(s);
+  docs.forEach(function(c){hArrow(arrows,700,c[1]-14,1020,480,{s:WB.green,w:5})});
+  A.draw(arrows,7.4,8.8);
+  const portal=G(s);
+  hR(portal,1040,400,520,170,{s:WB.green,w:7});
+  T(portal,1300,490,'SIDOPI GO',{size:64,fill:WB.green,anchor:'middle',cls:'hand'});
+  T(portal,1300,545,'portal perizinan',{size:28,fill:WB.ink,anchor:'middle',cls:'hand'});
+  A.pop(portal,8.4,9.8,1300,480);
+  const kk=G(s);
+  hR(kk,1040,626,760,112,{s:WB.red,w:6});
+  T(kk,1075,692,'KKOP / zona terlarang → persetujuan',{size:36,fill:WB.red,cls:'hand'});
+  A.fade(kk,10.4,11.6);
+  const cmd=G(s);
+  T(cmd,1040,800,'Kedudukan drone satuan',{size:40,fill:WB.ink,cls:'hand'});
+  T(cmd,1040,856,'dipastikan komandan.',{size:40,fill:WB.ink,cls:'hand'});
+  A.write(cmd,12.2,14.2,{x:1040,y:756,width:700,height:130});
+  const m=marker(s,WB.blue);A.pen(m,[{t:0,x:1240,y:170},{t:1.6,x:660,y:280},{t:3.2,x:740,y:420},{t:7.4,x:740,y:720},{t:8.8,x:1040,y:520},{t:9.8,x:1620,y:500},{t:11.6,x:1840,y:740},{t:14.2,x:1800,y:940},{t:15,x:1840,y:980}]);
+});
+function WB2(){return WB.ink}
+
+/* 17 — Isometric: tangga latihan */
+BUILD.push(function(s,A){
+  bgIso(s);isoHead(s,'Program latihan bertahap','BAB 17 · 12 SESI, NAIK SETELAH TUNTAS');
+  const ox=1230,oy=760;
+  const steps=[['Tahap 1','Teori & aturan','sesi 1–3'],['Tahap 2','Simulator','sesi 4–6'],['Tahap 3','Lapangan didampingi','sesi 7–9'],['Tahap 4','Mandiri terbatas','sesi 10–12']];
+  /* tangga: semua balok dulu, nomor menyusul di atasnya */
+  const lad=G(s),nums=G(s);
+  for(let i=0;i<4;i++){
+    const g=G(lad),x=ox+i*132,y=oy-i*68;
+    isoBox(g,x,y,-1,-1,0,152,68);
+    A.rise(g,.3+i*1.25,1.3+i*1.25,28);
+    const n=G(nums),a=iso(-76,-76,68);
+    T(n,x+a[0],y+a[1]+14,String(i+1),{size:44,fill:IS.ink,anchor:'middle',weight:600,cls:'disp'});
+    A.fade(n,.9+i*1.25,1.5+i*1.25);
+  }
+  const fig=figure(s,ox+16,oy-14,1.3,IS.ink);
+  A.raw(fig,1.0,12,function(el,p){const u=Math.min(3,Math.max(0,(p*12-1.2)/2.6));
+    el.setAttribute('transform','translate('+(ox+16+u*132).toFixed(1)+','+(oy-14-u*68).toFixed(1)+') scale(1.3)')});
+  A.fade(fig,.9,1.6);
+  /* daftar tahap di kiri */
+  const list=G(s);
+  steps.forEach(function(st,i){
+    const g=G(list),y=300+i*84;
+    add(g,'rect',{x:120,y:y-46,width:54,height:54,rx:10,fill:IS.left});
+    T(g,147,y-8,String(i+1),{size:30,fill:'#fff',anchor:'middle',weight:600,cls:'disp'});
+    T(g,196,y-18,st[1],{size:33,fill:IS.ink});
+    T(g,196,y+10,st[2],{size:24,fill:IS.dim,cls:'mono'});
+    A.rise(g,.4+i*1.25,1.3+i*1.25,20);
+  });
+  const notes=G(s);
+  ['Naik tingkat hanya setelah tingkat sebelumnya tuntas','Penyegaran setelah 30 hari tidak terbang','Catat tiap sesi dalam buku latihan'].forEach(function(t,i){
+    const g=G(notes);T(g,120,690+i*62,'· '+t,{size:30,fill:IS.ink});A.rise(g,6.0+i*1.7,6.9+i*1.7,18)});
+});
+
+/* 18 — Whiteboard: studi kasus meja */
+BUILD.push(function(s,A){
+  bgBoard(s);
+  const h=T(s,130,150,'Latihan meja: putuskan tanpa terbang',{size:58,fill:WB.ink,cls:'hand'});A.write(h,.2,1.8);
+  const cases=[
+    ['Baterai lemah di jarak jauh','Pulang sekarang, jangan tunda',WB.red],
+    ['Sinyal hilang di balik bukit','Tetap di tempat, arahkan antena',C.yellow],
+    ['Hujan di tengah tugas','Batalkan, amankan perangkat',WB.blue]
+  ];
+  cases.forEach(function(c,i){
+    const g=G(s),x=130+i*580;
+    hR(g,x,280,520,420,{s:c[2],w:6});
+    T(g,x+34,370,'KASUS '+(i+1),{size:34,fill:c[2],cls:'hand'});
+    T(g,x+34,450,c[0],{size:38,fill:WB.ink,cls:'hand'});
+    A.draw(g,1.4+i*1.5,2.6+i*1.5);
+    const ans=G(s);
+    T(ans,x+34,600,c[1],{size:34,fill:WB.green,cls:'hand'});
+    const ck=hCheck(ans,x+34,630,44,{s:WB.green,w:6});
+    A.write(ans,5.6+i*1.3,6.6+i*1.3,{x:x+20,y:560,width:500,height:120});
+  });
+  const note=T(s,130,820,'Keputusan dilatih di meja supaya cepat di lapangan.',{size:44,fill:WB.ink,cls:'hand'});
+  A.write(note,8.6,10.0);
+  const m=marker(s,WB.green);A.pen(m,[{t:0,x:1300,y:170},{t:1.8,x:700,y:320},{t:5,x:1860,y:320},{t:6.6,x:700,y:640},{t:8.6,x:1500,y:660},{t:10,x:1380,y:860}]);
+});
+
+/* 19 — Whiteboard: uji kompetensi & penutup */
+BUILD.push(function(s,A){
+  bgBoard(s);
+  const h=T(s,130,160,'Uji kompetensi',{size:66,fill:WB.ink,cls:'hand'});A.write(h,.1,1.2);
+  const col1=G(s);
+  hR(col1,130,250,760,420,{s:WB.blue,w:6});
+  T(col1,170,330,'TEORI',{size:50,fill:WB.blue,cls:'hand'});
+  ['Aturan & batas','Prosedur & darurat','Spesifikasi pokok'].forEach(function(t,i){T(col1,170,410+i*74,'· '+t,{size:34,fill:WB.ink,cls:'hand'})});
+  A.draw(col1,.8,2.2);
+  const col2=G(s);
+  hR(col2,960,250,830,420,{s:WB.green,w:6});
+  T(col2,1000,330,'PRAKTIK',{size:50,fill:WB.green,cls:'hand'});
+  ['Daftar periksa','Melayang & lintasan','Pendaratan & darurat'].forEach(function(t,i){T(col2,1000,410+i*74,'· '+t,{size:34,fill:WB.ink,cls:'hand'})});
+  A.draw(col2,1.6,3.0);
+  const close=G(s);
+  T(close,960,772,'TERBANG AMAN · TERBANG SAH',{size:60,fill:WB.ink,anchor:'middle',cls:'hand'});
+  T(close,960,846,'AMANKAN DATANYA',{size:60,fill:WB.red,anchor:'middle',cls:'hand'});
+  A.fade(close,3.4,4.8);
+  const ring=hC(s,960,812,520,{s:WB.red,w:7,ry:106});A.draw(ring,4.8,6.4);
+  const ring2=hC(s,960,812,542,{s:WB.red,w:5,ry:118});A.draw(ring2,6.0,7.4);
+  const m=marker(s,WB.red);A.pen(m,[{t:0,x:1200,y:180},{t:2.2,x:960,y:300},{t:3,x:1840,y:320},{t:4.8,x:1500,y:860},{t:7.4,x:1520,y:980},{t:8,x:1560,y:1000}]);
+});
+
+/* =============================== PEMASANGAN =============================== */
+const stage=document.getElementById('stage');
+let mounted=false;
+function mount(){
+SCENES.forEach(function(sc,i){
+  const svg=mk('svg',{viewBox:'0 0 '+W+' '+H,preserveAspectRatio:'xMidYMid slice'});
+  const defs=add(svg,'defs',{});
+  const rg=add(defs,'radialGradient',{id:'vign'+i,cx:'50%',cy:'46%',r:'72%'});
+  add(rg,'stop',{offset:'60%','stop-color':'#000','stop-opacity':'0'});
+  add(rg,'stop',{offset:'100%','stop-color':'#000','stop-opacity':'.42'});
+  const lg=add(defs,'linearGradient',{id:'sheen'+i,x1:'0',y1:'0',x2:'1',y2:'1'});
+  add(lg,'stop',{offset:'0%','stop-color':'#fff','stop-opacity':'.0'});
+  add(lg,'stop',{offset:'45%','stop-color':'#fff','stop-opacity':'.5'});
+  add(lg,'stop',{offset:'100%','stop-color':'#fff','stop-opacity':'.0'});
+  stage.appendChild(svg);
+  sc.svg=svg;sc.A=Anim();
+  /* alias gradien per-adegan */
+  sc.vign='url(#vign'+i+')';sc.sheen='url(#sheen'+i+')';
+  try{BUILD[i](svg,sc.A)}catch(err){console.error('adegan '+(i+1),err)}
+  /* perbaiki rujukan gradien global ke milik adegan ini */
+  svg.querySelectorAll('[fill="url(#vign)"]').forEach(function(n){n.setAttribute('fill',sc.vign)});
+  svg.querySelectorAll('[fill="url(#sheen)"]').forEach(function(n){n.setAttribute('fill',sc.sheen)});
+});
+mounted=true;cur=-1;render();keBab();
+}
+
+/* =============================== PEMUTARAN ================================ */
+let t=0,playing=false,last=0,subsOn=true,cur=-1;
+const subEl=document.getElementById('sub'),hudL=document.getElementById('hudL'),hudR=document.getElementById('hudR'),
+      prog=document.getElementById('prog'),scrub=document.getElementById('scrub'),clock=document.getElementById('clock'),
+      btnPlay=document.getElementById('play'),vo=document.getElementById('vo');
+/* Narasi ElevenLabs tersimpan sebagai aset artefak dan menjadi penggerak jam:
+   selama audio berjalan, waktu film diambil dari audio.currentTime. */
+let voOK=false;
+vo.addEventListener('canplay',function(){voOK=true});
+vo.addEventListener('ended',function(){pause()});
+vo.addEventListener('error',function(){voOK=false});
+scrub.max=TOTAL;scrub.step=0.05;
+function fmt(x){const m=Math.floor(x/60),s=Math.floor(x%60);return (m<10?'0':'')+m+':'+(s<10?'0':'')+s}
+function wrap(s,n){ if(s.length<=n)return [s];
+  const w=s.split(' ');let a='',b='';
+  for(let i=0;i<w.length;i++){ if((a+' '+w[i]).trim().length<=n&&!b)a=(a+' '+w[i]).trim(); else b=(b+' '+w[i]).trim() }
+  return b?[a,b]:[a] }
+function render(){
+  if(!mounted)return;
+  let i=0;while(i<SCENES.length-1&&t>=SCENES[i].t1)i++;
+  if(i!==cur){ SCENES.forEach(function(s,k){s.svg.classList.toggle('on',k===i)}); cur=i; }
+  const sc=SCENES[i],local=(t-sc.t0)*sc.dur/sc.real;
+  sc.A.list.forEach(function(a){
+    const p=(local-a.s)/((a.e-a.s)||1);
+    a.f(a.el,p<0?0:p>1?1:p);
+  });
+  hudL.innerHTML='BAGIAN '+sc.part+' · '+PARTS[sc.part];
+  hudR.innerHTML='<b>BAB '+sc.bab+'</b> · '+sc.style+' · '+fmt(t);
+  prog.style.width=(t/TOTAL*100)+'%';
+  clock.textContent=fmt(t)+' / '+fmt(TOTAL);
+  if(document.activeElement!==scrub)scrub.value=t;
+  if(subsOn){
+    const c=CUES.find(function(q){return t>=q.start&&t<q.end});
+    if(c){const L=wrap(c.text,44);subEl.innerHTML='<span>'+L.join('<br>')+'</span>'}else subEl.innerHTML='';
+  } else subEl.innerHTML='';
+}
+function loop(ts){
+  if(!playing)return;
+  if(!last)last=ts;
+  if(voOK&&!vo.paused&&!vo.seeking)t=vo.currentTime; else t+=(ts-last)/1000;
+  last=ts;
+  if(t>=TOTAL){t=TOTAL;playing=false;btnPlay.textContent='Putar';render();return}
+  render();requestAnimationFrame(loop);
+}
+function play(){ if(t>=TOTAL-0.05)t=0; playing=true;last=0;btnPlay.textContent='Jeda';
+  if(voOK){try{if(Math.abs(vo.currentTime-t)>0.08)vo.currentTime=t;vo.play().catch(function(){})}catch(e){}}
+  requestAnimationFrame(loop) }
+function pause(){ playing=false;btnPlay.textContent='Putar';if(voOK){try{vo.pause()}catch(e){}} }
+btnPlay.onclick=function(){ playing?pause():play() };
+document.getElementById('restart').onclick=function(){ t=0;cur=-1;if(voOK){try{vo.currentTime=0}catch(e){}}render();if(!playing)play() };
+scrub.oninput=function(){ t=parseFloat(scrub.value);if(voOK){try{vo.currentTime=t}catch(e){}}render() };
+document.getElementById('tsub').onclick=function(){ subsOn=!subsOn;this.textContent='Subtitle: '+(subsOn?'aktif':'mati');render() };
+document.getElementById('tvol').onclick=function(){ vo.muted=!vo.muted;this.textContent='Suara: '+(vo.muted?'mati':'aktif') };
+document.getElementById('trec').onclick=function(){ document.body.classList.toggle('rec');this.textContent=document.body.classList.contains('rec')?'Keluar mode rekam':'Mode rekam' };
+document.getElementById('tfs').onclick=function(){ const f=document.getElementById('frame');
+  if(document.fullscreenElement)document.exitFullscreen&&document.exitFullscreen();
+  else f.requestFullscreen&&f.requestFullscreen().catch(function(){}) };
+window.addEventListener('keydown',function(e){
+  if(e.code==='Space'){e.preventDefault();playing?pause():play()}
+  if(e.code==='ArrowRight'){t=Math.min(TOTAL,t+5);render()}
+  if(e.code==='ArrowLeft'){t=Math.max(0,t-5);render()}
+});
+/* Tautan bab dari LMS: #bab-01 sampai #bab-19 melompat ke awal adegan bab itu.
+   Film tidak diputar sendiri, karena suara hanya boleh mulai setelah penonton menekan tombol. */
+function keBab(){
+  const m=/^#bab-(\d{1,2})$/.exec(location.hash||''); if(!m)return;
+  const n=String(parseInt(m[1],10));
+  const i=SCENES.findIndex(function(s){return s.bab.split('·').map(function(x){return x.trim()}).indexOf(n)>=0});
+  if(i>=0){ t=SCENES[i].t0; cur=-1; pause(); render() }
+}
+window.addEventListener('hashchange',keBab);
+
+/* huruf tangan dan mono harus termuat sebelum adegan dibangun,
+   karena singkap tulisan memakai lebar teks sebenarnya */
+(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(mount);
+setTimeout(function(){if(!mounted)mount()},2500);
+window.__FILM={TOTAL:TOTAL,SCENES:SCENES,CUES:CUES};
+window.__seek=function(x){t=x;pause();if(voOK){try{vo.currentTime=x}catch(e){}}render()};
+window.__ready=function(){return mounted};
+</script>
+
+</body>
+</html>

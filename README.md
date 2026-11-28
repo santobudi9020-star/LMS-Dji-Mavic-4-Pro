@@ -17,6 +17,7 @@ Tiga peran: **peserta** (nama + kode satuan, tanpa akun), **instruktur**, dan **
 | `app.js` | Logika aplikasi, penilaian, dan lapisan data |
 | `modul.js` | Materi dan soal 19 modul |
 | `logo.png`, `favicon.png` | Logo Gugus Keamanan Laut untuk header dan halaman masuk |
+| `video/index.html`, `video/narasi.mp3` | Film ringkasan 4 menit 44 detik (19 adegan, subtitle, narasi). Tombol video di tiap modul membuka `/video/#bab-NN` |
 | `config.js` | URL dan kunci anon Supabase. **Wajib diisi** |
 | `supabase/schema.sql` | Tabel, kebijakan RLS, tampilan rekap, data awal |
 | `vercel.json` | Pengaturan header dan cache |
