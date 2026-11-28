@@ -16,6 +16,7 @@ Tiga peran: **peserta** (nama + kode satuan, tanpa akun), **instruktur**, dan **
 | `styles.css` | Seluruh gaya tampilan, termasuk mode gelap |
 | `app.js` | Logika aplikasi, penilaian, dan lapisan data |
 | `modul.js` | Materi dan soal 19 modul |
+| `logo.png`, `favicon.png` | Logo Gugus Keamanan Laut untuk header dan halaman masuk |
 | `config.js` | URL dan kunci anon Supabase. **Wajib diisi** |
 | `supabase/schema.sql` | Tabel, kebijakan RLS, tampilan rekap, data awal |
 | `vercel.json` | Pengaturan header dan cache |
@@ -38,7 +39,7 @@ Tanpa kerangka kerja, tanpa `npm install`, tanpa langkah build. Supabase dipangg
 2. Tempel seluruh isi `supabase/schema.sql`, lalu tekan **Run**.
 3. Skrip ini aman dijalankan ulang bila sewaktu-waktu perlu diperbarui.
 
-Setelah selesai, tabel `kelas`, `peserta`, `progres`, `nilai`, `riwayat`, `profil`, dan `pengaturan` sudah terbentuk beserta kebijakan RLS-nya. Dua kode satuan contoh, `PAJA-01` dan `PAJA-02`, ikut dibuat.
+Setelah selesai, tabel `kelas`, `peserta`, `progres`, `nilai`, `riwayat`, `profil`, dan `pengaturan` sudah terbentuk beserta kebijakan RLS-nya. Satu kode satuan awal, `GKL-I` (Guskamla Koarmada I), ikut dibuat.
 
 ### 3. Isi `config.js`
 

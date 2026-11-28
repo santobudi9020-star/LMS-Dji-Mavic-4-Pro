@@ -28,7 +28,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .barIn{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:14px;
   padding-block:11px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .brand{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:.97rem;white-space:nowrap}
-.brand svg{flex:none}
+.brand .logo{flex:none;border-radius:50%;display:block}
+.brandTxt{display:flex;flex-direction:column;line-height:1.15}
+.brandTxt b{font-size:.95rem}
+.brandTxt small{font-family:'Inter',sans-serif;font-weight:500;font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut,#64748b)}
+.loginLogo{display:block;margin:0 auto 10px;width:104px;height:104px;border-radius:50%}
+.loginUnit{text-align:center;font-size:.78rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--mut,#64748b);margin:-2px 0 6px}
 .barSpace{flex:1}
 .who{font-size:.8rem;color:var(--dim);text-align:right;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .who b{color:var(--fg);display:block;font-weight:600}
@@ -131,7 +136,7 @@ tr:last-child td{border-bottom:none}
 h2.page{font-size:1.5rem;margin-bottom:4px}
 p.sub{color:var(--dim);margin:0 0 20px;font-size:.92rem}
 @media(max-width:560px){
-  .barIn{gap:9px}.brand span{display:none}
+  .barIn{gap:9px}.brandTxt small{display:none}
   main{padding-block:18px 50px}
   .modRow{padding:11px 13px;gap:11px}
 }

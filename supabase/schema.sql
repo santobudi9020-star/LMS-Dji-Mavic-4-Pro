@@ -292,8 +292,7 @@ order by n.bab;
 -- ---------------------------------------------------------------------
 
 insert into public.kelas (kode, nama_satuan) values
-  ('PAJA-01', 'Angkatan PAJA 01'),
-  ('PAJA-02', 'Angkatan PAJA 02')
+  ('GKL-I', 'Guskamla Koarmada I')
 on conflict (kode) do nothing;
 
 -- ---------------------------------------------------------------------

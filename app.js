@@ -325,6 +325,8 @@ function vMasuk(){
   let peran='peserta';
   const wrap=el('div',{style:'max-width:460px;margin:20px auto'});
   const kartu=el('div',{class:'card'});
+  wrap.appendChild(el('img',{class:'loginLogo',src:'logo.png',alt:'Logo Gugus Keamanan Laut'}));
+  wrap.appendChild(el('div',{class:'loginUnit'},'Guskamla Koarmada I'));
   wrap.appendChild(el('h2',{class:'page',style:'text-align:center'},'Masuk'));
   wrap.appendChild(el('p',{class:'sub',style:'text-align:center'},'Pelatihan mandiri pengoperasian drone DJI Mavic 4 Pro · 19 modul'));
   const tabs=el('div',{class:'tabs'});
@@ -340,7 +342,7 @@ function vMasuk(){
     isi.innerHTML='';
     if(peran==='peserta'){
       const nama=el('input',{type:'text',placeholder:'Nama lengkap dan pangkat',autocomplete:'name'});
-      const kode=el('input',{type:'text',placeholder:'Contoh: PAJA-01',style:'text-transform:uppercase'});
+      const kode=el('input',{type:'text',placeholder:'Contoh: GKL-I',style:'text-transform:uppercase'});
       isi.appendChild(el('div',{class:'field'},el('label',{},'Nama peserta'),nama));
       isi.appendChild(el('div',{class:'field'},el('label',{},'Kode satuan dari instruktur'),kode,
         el('div',{class:'hint'},'Kode ini diberikan instruktur. Peserta dengan kode yang sama berada dalam satu kelas.')));
@@ -843,7 +845,7 @@ async function vAdmin(){
 
   const s2=el('div',{class:'sec'});
   s2.appendChild(el('h3',{},'Kode satuan'));
-  const kodeBaru=el('input',{type:'text',placeholder:'Contoh: PAJA-03',style:'text-transform:uppercase'});
+  const kodeBaru=el('input',{type:'text',placeholder:'Contoh: GKL-II',style:'text-transform:uppercase'});
   const namaBaru=el('input',{type:'text',placeholder:'Nama satuan, boleh dikosongkan'});
   const pesan2=el('div',{class:'hint'});
   const daftarKelas=el('div',{style:'display:flex;gap:8px;flex-wrap:wrap;margin-top:12px'});
